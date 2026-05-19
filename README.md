@@ -1,57 +1,92 @@
-# Autonomous AI Email Reply Agent
+# Production Email Support Agent (Gemini + Verified JSON Data)
 
-This is an autonomous email agent that checks incoming emails, filters them based on content, generates context-aware replies using AI (OpenRouter with Pollinations fallback), and sends replies via SMTP.
+This agent checks unread emails, filters spam/risky content, generates safe support replies with Gemini, and sends responses through SMTP.
 
-## Features
+It is reusable for any company by changing only:
+- `.env`
+- `company_details.json`
+- `product_details.json`
 
-- **Continuous Monitoring**: Checks for new emails every X seconds.
-- **Smart Filtering**: Skips spam, automated messages, OTPs, and newsletters.
-- **Context Awareness**: Reads previous messages in the thread (simulated via headers for now).
-- **AI-Powered**: Uses OpenRouter for primary AI and Pollinations as fallback.
-- **Database Tracking**: Avoids duplicate replies by tracking processed emails in SQLite.
-- **Detailed Logging**: Logs all actions for auditing.
+## Core guarantees
+
+- Replies are generated using only verified config data from JSON files.
+- If information is missing, the agent states:  
+  `This information is not available in our current support records.`
+- API keys are loaded securely from `.env` (not hardcoded).
+- Spam and suspicious prompt-injection emails are filtered.
+- Production-safe fallback messages are used on generation failures.
 
 ## Setup
 
-1.  **Clone the Repository**
+1. Create and activate virtual environment:
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
 
-2.  **Create Virtual Environment**
-    ```bash
-    python -m venv venv
-    venv\Scripts\activate  # Windows
-    # source venv/bin/activate # Linux/Mac
-    ```
+2. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
 
-3.  **Install Dependencies**
-    ```bash
-    pip install -r requirements.txt
-    ```
+3. Fill `.env` with real values:
+```ini
+IMAP_SERVER=imap.gmail.com
+IMAP_PORT=993
+IMAP_USER=your_email@example.com
+IMAP_PASSWORD=your_imap_app_password
 
-4.  **Configure Environment**
-    - Copy `.env.example` to `.env`.
-    - Fill in your IMAP, SMTP, and OpenRouter credentials.
+SMTP_SERVER=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your_email@example.com
+SMTP_PASSWORD=your_smtp_app_password
 
-    ```ini
-    IMAP_SERVER=imap.gmail.com
-    IMAP_PORT=993
-    IMAP_USER=your_email@gmail.com
-    IMAP_PASSWORD=your_app_password
+GEMINI_API_KEY=your_real_gemini_key
+GEMINI_MODEL=gemini-2.5-flash-lite
+CHECK_INTERVAL_SECONDS=60
+MAX_FETCH_PER_CYCLE=50
+MAX_REPLIES_PER_CYCLE=20
+DB_PATH=email_agent.db
+```
 
-    SMTP_SERVER=smtp.gmail.com
-    SMTP_PORT=587 
-    SMTP_USER=your_email@gmail.com
-    SMTP_PASSWORD=your_app_password
+4. Replace sample values in:
+- `company_details.json`
+- `product_details.json`
 
-    OPENROUTER_API_KEY=your_key
-    CHECK_INTERVAL_SECONDS=60
-    ```
+5. Run:
+```bash
+python src/main.py
+```
 
-5.  **Run the Agent**
-    ```bash
-    python src/main.py
-    ```
+## JSON requirements
 
-## Notes
+`company_details.json` must include:
+- `company_name`
+- `address`
+- `contact_email`
+- `phone_number`
+- `business_hours`
+- `website`
+- `policies`
+- `brand_tone`
 
-- Ensure "Less Secure Apps" access or App Passwords are enabled for Gmail/IMAP provider.
-- Be careful with `CHECK_INTERVAL_SECONDS` to avoid rate limiting.
+`product_details.json` must include:
+- top-level `products` array
+- each product must include:
+  - `product_name`
+  - `description`
+  - `price`
+  - `availability`
+  - `categories`
+  - `faqs`
+  - `return_refund_details`
+  - `shipping_information`
+
+## Production notes
+
+- Keep JSON files as the single source of truth.
+- Never put real API keys in git.
+- Use app passwords for IMAP/SMTP providers where required.
+- The agent ignores no-reply/automated and security-auth emails.
+- Prompt-injection style instructions are filtered before reply generation.
+- Reply processing is isolated per email so one bad message does not crash the whole cycle.

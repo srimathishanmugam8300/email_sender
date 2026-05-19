@@ -1049,3 +1049,1910 @@
 2026-03-09 09:56:11,651 - database - INFO - Email None marked as processed.
 2026-03-09 09:56:11,651 - email_client - INFO - Marking email as read: 151
 2026-03-09 09:56:14,652 - email_client - INFO - Email marked as read
+2026-05-02 14:55:38,138 - root - INFO - Logging initialized.
+2026-05-02 14:55:38,139 - __main__ - INFO - .env loaded from: R:\PROJECTS_GENOR\maily\email_sender\.env
+2026-05-02 14:55:38,140 - database - INFO - Database initialized successfully.
+2026-05-02 14:55:38,141 - __main__ - INFO - Agent started with interval: 60 seconds
+2026-05-02 14:55:38,141 - __main__ - INFO - Gemini model configured: gemini-2.5-flash-lite
+2026-05-02 14:55:38,141 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 14:55:38,143 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 14:56:20,258 - email_client - ERROR - IMAP fetch failed: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-05-02 14:56:20,258 - email_client - INFO - Total unread emails fetched: 0
+2026-05-02 14:56:20,259 - __main__ - INFO - Unread emails found: 0
+2026-05-02 14:57:20,356 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 14:57:20,356 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 14:57:22,700 - email_client - INFO - IMAP connection successful
+2026-05-02 14:57:24,829 - email_client - INFO - New email detected: Supreme Spirals
+2026-05-02 14:57:25,472 - email_client - INFO - New email detected: Meet the 2026 IEEE President-Elect Candidates Forum
+2026-05-02 14:57:26,187 - email_client - INFO - New email detected: Kaggle Benchmarks: Introducing Community-Driven Evaluation
+2026-05-02 14:57:26,792 - email_client - INFO - New email detected: Competition Launch: Jigsaw - Agile Community Rules Classification
+2026-05-02 14:57:27,392 - email_client - INFO - New email detected: Call for Papers | ICDDS 2025 | IIT Dharwad, India
+2026-05-02 14:57:28,595 - email_client - INFO - New email detected: Product Update: Branching Improvements, Bulk User Management, Focus Borders + More
+2026-05-02 14:57:29,402 - email_client - INFO - New email detected: New to SQL? Start here with Microsoft ➡️
+2026-05-02 14:57:30,245 - email_client - INFO - New email detected: New for you: AI-900 - Azure AI Fundamentals and Two Practice Tests
+2026-05-02 14:57:30,874 - email_client - INFO - New email detected: Dr. Kalam's 10th Memorial Observance: Keynote Talk, Hackathon & Free Internship
+2026-05-02 14:57:31,514 - email_client - INFO - New email detected: Dr. Kalam's 10th Memorial Observance: Keynote Talk, Hackathon , Internship
+2026-05-02 14:57:32,491 - email_client - INFO - New email detected: Masterclass on cloud essentials | Register now
+2026-05-02 14:57:33,006 - email_client - INFO - New email detected: Call for Papers - ICEI-2026 Deadline Extended
+2026-05-02 14:57:33,645 - email_client - INFO - New email detected: IEEE APSCON 2026: Call for Papers
+2026-05-02 14:57:34,254 - email_client - INFO - New email detected: IEEE ICEdge Call for Papers
+2026-05-02 14:57:34,653 - email_client - INFO - New email detected: Competition Launch: Mitsui & Co. Commodity Prediction
+2026-05-02 14:57:35,111 - email_client - INFO - New email detected: Reminder - Register for the Second Session of the Meet the 2026
+ IEEE President-Elect Candidates Forum on 4 August 2025, 17:30 AEST (7:30
+ UTC)
+2026-05-02 14:57:35,826 - email_client - INFO - New email detected: Recommended: Supervised Machine Learning: Regression and Classification
+2026-05-02 14:57:36,419 - email_client - INFO - New email detected: [CodePen Spark] Articles in Style
+2026-05-02 14:57:37,026 - email_client - INFO - New email detected: Make progress in 60 minutes!
+2026-05-02 14:57:37,697 - email_client - INFO - New email detected: Robotics News
+2026-05-02 14:57:38,042 - email_client - INFO - New email detected: Lead2Next: A Lecture Series on Leadership, Innovation and Ethics (EPISODE 2)
+2026-05-02 14:57:38,378 - email_client - INFO - New email detected: srimathi s: Change Password @Open Source India
+2026-05-02 14:57:39,402 - email_client - INFO - New email detected: srimathi s: Change Password @Open Source India
+2026-05-02 14:57:40,502 - email_client - INFO - New email detected: Get access to Google AI Pro for 3 months
+2026-05-02 14:57:41,328 - email_client - INFO - New email detected: Trump Resets AI Policy, Qwen3’s Agentic Advance, U.S. Chips for China, The Trouble With AI Friends
+2026-05-02 14:57:41,694 - email_client - INFO - New email detected: Call for Papers: AMICT 2025 @ Hybrid Mode
+2026-05-02 14:57:42,181 - email_client - INFO - New email detected: [Final Submission Deadline 31 August 2025] [HRD Claimable] Virtual Conference: GECOST 2025
+2026-05-02 14:57:42,816 - email_client - INFO - New email detected: IEEE Spectrum August Issue Now Available
+2026-05-02 14:57:43,301 - email_client - INFO - New email detected: New for you: Mastering NLP: Tokenization, Sentiment Analysis & Neural MT
+2026-05-02 14:57:43,800 - email_client - INFO - New email detected: Nominate yourself for a Community Award at FFDC 2025
+2026-05-02 14:57:44,213 - email_client - INFO - New email detected: Turn obstacles into opportunities with Stanford Online
+2026-05-02 14:57:44,671 - email_client - INFO - New email detected: Submit your app to the FFDC 2025 Community Awards (and join us in San Francisco!)
+2026-05-02 14:57:45,249 - email_client - INFO - New email detected: Recommended: Deep Learning
+2026-05-02 14:57:45,610 - email_client - INFO - New email detected: Introducing Kaggle Game Arena: Where AI Models Compete
+2026-05-02 14:57:45,996 - email_client - INFO - New email detected: [CodePen Spark] You're Muted
+2026-05-02 14:57:46,388 - email_client - INFO - New email detected: [You’re Invited] Free Virtual IEEE Authorship and Open Access Symposium
+2026-05-02 14:57:46,937 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 14:57:47,270 - email_client - INFO - New email detected: AISYWLC 2025 - Be the Face of IEEE in Your Section | Ambassador Applications Now Open
+2026-05-02 14:57:47,796 - email_client - INFO - New email detected: IEEE Technical Activities Spotlight Digest Q3 2025
+2026-05-02 14:57:48,201 - email_client - INFO - New email detected: AI Alert
+2026-05-02 14:57:48,589 - email_client - INFO - New email detected: Webinar on 'IEEE Awards -Recognizing Members' Contribution'
+2026-05-02 14:57:49,008 - email_client - INFO - New email detected: Jayaragul, Your August Member Benefits Bulletin is Here!
+2026-05-02 14:57:49,414 - email_client - INFO - New email detected: What's New in FlutterFlow - Rebuild Action and Preview Custom Date Formats
+2026-05-02 14:57:49,753 - email_client - INFO - New email detected: Competition Launch: NeurIPS 2025 - Google Code Golf Championship
+2026-05-02 14:57:50,187 - email_client - INFO - New email detected: Data science skills that get you hired
+2026-05-02 14:57:50,531 - email_client - INFO - New email detected: Competition Launch: Open Model Red-Teaming Challenge
+2026-05-02 14:57:50,977 - email_client - INFO - New email detected: Open Agentic LLMs Proliferate, Robot Removes Gallbladders,
+ Reasoning Models Boost Emissions, OpenAI Re-Opens
+2026-05-02 14:57:51,424 - email_client - INFO - New email detected: New for you: Quick Start Guide to Large Language Models (LLMs)
+2026-05-02 14:57:51,839 - email_client - INFO - New email detected: Jayaragul, Veo 3 with native audio is now in the Gemini API
+2026-05-02 14:57:52,780 - email_client - INFO - New email detected: From GPT-2 to gpt-oss: Analyzing the Architectural Advances
+2026-05-02 14:57:53,292 - email_client - INFO - New email detected: Ends tomorrow! 3 months of Google AI Pro is still here.
+2026-05-02 14:57:53,713 - email_client - INFO - New email detected: Recommended: Google Data Analytics
+2026-05-02 14:57:54,288 - email_client - INFO - New email detected: Call for Nominations for 2025 MGA Individual Awards
+2026-05-02 14:57:54,651 - email_client - INFO - New email detected: Liquid Galleries, corner-shape, and Cat-ptcha
+2026-05-02 14:57:54,986 - email_client - INFO - New email detected: Invitation: 2026-2027 IEEE Region 11 Director-Elect Candidates Online Forum
+2026-05-02 14:57:55,341 - email_client - INFO - New email detected: Meet the Speakers at the IEEE Authorship and Open Access Symposium
+ on 4 September
+2026-05-02 14:57:55,755 - email_client - INFO - New email detected: Robotics News
+2026-05-02 14:57:56,120 - email_client - INFO - New email detected: CFP: Supercomputing India - SCI2025
+2026-05-02 14:57:56,466 - email_client - INFO - New email detected: Call for Papers - IEEE INDICON 2025 | Regenerative Intelligence | Submit by Aug 31, 2025
+2026-05-02 14:57:56,877 - email_client - INFO - New email detected: International Conference on Computing and Communications, 1-3 Sep 2025
+2026-05-02 14:57:57,275 - email_client - INFO - New email detected: Call for Papers: IEEE Global Conference for Advancement in Technology (GCAT)
+2026-05-02 14:57:57,714 - email_client - INFO - New email detected: 2025 Second IEEE International Conference for Women in Computing
+2026-05-02 14:57:58,053 - email_client - INFO - New email detected: Competition Launch: BigQuery AI - Building the Future of Data
+2026-05-02 14:57:58,583 - email_client - INFO - New email detected: Don't Miss Out on the IEEE Technical Activities Spotlight Digest Q3
+ 2025
+2026-05-02 14:57:58,936 - email_client - INFO - New email detected: [CodePen Spark] CSS attr() Has Super Powers Now
+2026-05-02 14:57:59,333 - email_client - INFO - New email detected: Students Newsletter: Global Coding Showdown Begins 25 October — Are You In?
+2026-05-02 14:57:59,716 - email_client - INFO - New email detected: IEEE Xplore Author Alert - Anuradha Annaswamy
+2026-05-02 14:58:00,039 - email_client - INFO - New email detected: 2025 Conference Leadership Workshop - New Delhi (11-12 sep 2025)
+2026-05-02 14:58:00,468 - email_client - INFO - New email detected: Take your Python data skills to the next level
+2026-05-02 14:58:00,842 - email_client - INFO - New email detected: From idea to app in minutes, meet Dreamflow
+2026-05-02 14:58:01,208 - email_client - INFO - New email detected: Build a Deep Research Agent – New Academy Course
+2026-05-02 14:58:01,674 - email_client - INFO - New email detected: GPT-5’s Rough Takeoff, AI Video Blockbusters, India's Homegrown LLMs, Synthetic Data Generation
+2026-05-02 14:58:02,022 - email_client - INFO - New email detected: [CfP] 8th IEEE FNWF 2025 and CTU Challenge, 10-12 Nov Bangalore-India
+2026-05-02 14:58:02,436 - email_client - INFO - New email detected: IEEE RASSE 2025 - Special Guests, New Deadlines & Registration Rates
+2026-05-02 14:58:02,788 - email_client - INFO - New email detected: Reminder: IEEE Spectrum August Issue Now Available
+2026-05-02 14:58:03,140 - email_client - INFO - New email detected: Build GenAI app prototypes in hours instead of weeks! Join our new course
+2026-05-02 14:58:03,511 - email_client - INFO - New email detected: Autumn Awaits! Launch Your Graduate Education
+2026-05-02 14:58:03,911 - email_client - INFO - New email detected: Power Up Your Path: Career Growth, Courses & Connections
+2026-05-02 14:58:04,315 - email_client - INFO - New email detected: Recommended: Google Data Analytics
+2026-05-02 14:58:04,672 - email_client - INFO - New email detected: [LAST CHANCE] Free Live Webinar: IEEE Authorship and Open Access
+ Symposium
+2026-05-02 14:58:05,093 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 14:58:05,416 - email_client - INFO - New email detected: Lead2Next: A Lecture Series on Leadership, Innovation and Ethics (EPISODE 3)
+2026-05-02 14:58:05,775 - email_client - INFO - New email detected: AI Dev 25, hosted by Andrew Ng, heads to New York City! Early Bird
+ tickets now open
+2026-05-02 14:58:06,171 - email_client - INFO - New email detected: AI Alert
+2026-05-02 14:58:06,494 - email_client - INFO - New email detected: World Entrepreneurs' Day Online Celebration
+2026-05-02 14:58:06,845 - email_client - INFO - New email detected: Call for Papers, Special Sessions, Tutorials, Reviewers: IEEE ICBDS 2025
+2026-05-02 14:58:07,431 - email_client - INFO - New email detected: Steal these 3 AI prompts for your next Flutter app 🚀
+2026-05-02 14:58:07,806 - email_client - INFO - New email detected: The Second Session of the Meet the 2026 IEEE President-Elect
+ Candidates Forum Recording Now Available
+2026-05-02 14:58:08,166 - email_client - INFO - New email detected: [CodePen Spark] Custom Functions, Superb Shadows, and Infinite Loops
+2026-05-02 14:58:08,568 - email_client - INFO - New email detected: IEEE Xplore Author Alert - Anuradha M. Annaswamy
+2026-05-02 14:58:08,908 - email_client - INFO - New email detected: CFP - 2025 IEEE ICoDSE | Batam (Hybrid) | GenAI and Software Engineering
+2026-05-02 14:58:09,334 - email_client - INFO - New email detected: 🎉 Unlimited skills, ₹7,999/year for a limited time
+2026-05-02 14:58:09,796 - email_client - INFO - New email detected: China Questions Nvidia, When Models Memorize, Mixture of Video
+ Experts, OpenAI & Oracle Join Forces
+2026-05-02 14:58:10,236 - email_client - INFO - New email detected: New for you: Mathematical Foundations for Data Science and Analytics
+2026-05-02 14:58:10,606 - email_client - INFO - New email detected: 📲 Get promo updates on WhatsApp!
+2026-05-02 14:58:11,013 - email_client - INFO - New email detected: Flex your degree to fit your life: Marc’s CU Boulder story
+2026-05-02 14:58:11,443 - email_client - INFO - New email detected: Recommended: IBM Data Science
+2026-05-02 14:58:11,840 - email_client - INFO - New email detected: [Important Correction] Regarding to "DeepSeek API Upgraded to DeepSeek-V3.1 & Pricing Adjustment"
+2026-05-02 14:58:12,202 - email_client - INFO - New email detected: [CodePen Spark] Electric SVG, Layered Text, and Rubber Banding
+2026-05-02 14:58:12,901 - email_client - INFO - New email detected: Robotics News
+2026-05-02 14:58:13,245 - email_client - INFO - New email detected: 7th ICECIE'2025 Call for Papers! Pattaya, Thailand (Deadline Extended)
+2026-05-02 14:58:13,596 - email_client - INFO - New email detected: Call for Papers for GCWCN 2025
+2026-05-02 14:58:13,957 - email_client - INFO - New email detected: [Time is Running Out] Free Live Webinar: IEEE Authorship and Open
+ Access Symposium
+2026-05-02 14:58:14,291 - email_client - INFO - New email detected: The 2025 IEEE PES Innovative Smart Grid Technologies Asia (IEEE PES ISGT Asia 2025)
+2026-05-02 14:58:14,657 - email_client - INFO - New email detected: IEEE Xplore Author Alert - Anuradha M. Annaswamy
+2026-05-02 14:58:15,025 - email_client - INFO - New email detected: Explore Cybersecurity & Sustainability Opportunities with Stanford Online
+2026-05-02 14:58:15,370 - email_client - INFO - New email detected: The 2025 IEEE PES Innovative Smart Grid Technologies Asia (IEEE PES ISGT Asia 2025)
+2026-05-02 14:58:15,724 - email_client - INFO - New email detected: srimathi’s offer to Upgrade to Essentials/PRO with 40% off ends in a few days
+2026-05-02 14:58:16,156 - email_client - INFO - New email detected: 🔥 ₹7,999/year for Coursera Plus: Invest in your future
+2026-05-02 14:58:16,609 - email_client - INFO - New email detected: AI-Powered Phones Get Proactive, Robot Antelope Joins Herd, LLM
+ Environmental Impacts Get Measured
+2026-05-02 14:58:17,025 - email_client - INFO - New email detected: Check out nano-banana: our newest image generation model
+2026-05-02 14:58:17,384 - email_client - INFO - New email detected: Your IEEE Journey: Just the Beginning!
+2026-05-02 14:58:17,775 - email_client - INFO - New email detected: IEEE APSCON 2026: Call for Papers
+2026-05-02 14:58:18,100 - email_client - INFO - New email detected: IEEE Microwave World Leaders Conclave on 15-16 September 2025
+2026-05-02 14:58:18,488 - email_client - INFO - New email detected: New for you: Generative AI for Software Engineers & Developers
+2026-05-02 14:58:18,843 - email_client - INFO - New email detected: Reminder: IEEE Microwave World Leaders Conclave on 15-16 September 2025
+2026-05-02 14:58:19,219 - email_client - INFO - New email detected: 📲 Promo updates via WhatsApp!
+2026-05-02 14:58:19,546 - email_client - INFO - New email detected: CFP: 2025 IEEE International Biomedical Instrumentation and Technology Conference (IBITeC)
+2026-05-02 14:58:19,951 - email_client - INFO - New email detected: Recommended: What is Data Science?
+2026-05-02 14:58:20,325 - email_client - INFO - New email detected: IEEE Spectrum September Issue Now Available
+2026-05-02 14:58:20,686 - email_client - INFO - New email detected: [CodePen Spark] Trends, Tiles, and Typographic Tricks
+2026-05-02 14:58:21,011 - email_client - INFO - New email detected: Registrations Open - IEEE Bangalore Technology Conclave (BTC) 2025
+2026-05-02 14:58:21,335 - email_client - INFO - New email detected: Final Call : IEEE INCOWOCO 2025
+2026-05-02 14:58:21,788 - email_client - INFO - New email detected: ✅ You’re all set. What’s your best next step?
+2026-05-02 14:58:22,131 - email_client - INFO - New email detected: 📌 Mark Your Calendar: 5-Day AI Agents Intensive Course With Google
+2026-05-02 14:58:22,486 - email_client - INFO - New email detected: [Final Reminder] Free Live Event: IEEE Authorship and Open Access
+ Symposium
+2026-05-02 14:58:22,945 - email_client - INFO - New email detected: AI Alert
+2026-05-02 14:58:23,275 - email_client - INFO - New email detected: The wait is over! Your ‘Cracking Placements in 2025’ Masterclass starts soon >>
+2026-05-02 14:58:23,650 - email_client - INFO - New email detected: [August] Deep Agents, OpenSWE, 1.0 alphas, and global meetups
+2026-05-02 14:58:23,978 - email_client - INFO - New email detected: Reminder: Registrations Open - IEEE Bangalore Technology Conclave (BTC) 2025
+2026-05-02 14:58:24,401 - email_client - INFO - New email detected: Jayaragul, Your September Member Benefits Bulletin is Here!
+2026-05-02 14:58:24,833 - email_client - INFO - New email detected: Need some help? We’ve got you covered
+2026-05-02 14:58:25,255 - email_client - INFO - New email detected: 🔥 ₹7,999/year for 2025’s top courses
+2026-05-02 14:58:25,586 - email_client - INFO - New email detected: Hackathon Highlight: OpenAI to Z Challenge!
+2026-05-02 14:58:26,013 - email_client - INFO - New email detected: Gemini’s Environmental Impact, China’s Emerging AI Hub, Chatbot Job Interviews, Security For Agents
+2026-05-02 14:58:26,575 - email_client - INFO - New email detected: New for you: Generative AI for Developers: All you need to know!
+2026-05-02 14:58:26,959 - email_client - INFO - New email detected: Want to figure out a winning proposal approach?
+2026-05-02 14:58:27,444 - email_client - INFO - New email detected: IEEE PUNECON 2025 | 12-15 December 2025
+2026-05-02 14:58:27,866 - email_client - INFO - New email detected: Call for Nominations: IEEE India Council Awards 2025
+2026-05-02 14:58:28,230 - email_client - INFO - New email detected: Elevate your AI Expertise with these Stanford Courses and Resources
+2026-05-02 14:58:28,569 - email_client - INFO - New email detected: COMSNETS 2026 Call for Papers | Deadline Extended
+2026-05-02 14:58:28,897 - email_client - INFO - New email detected: Invitation: R10 Horizon#2 Webinar: Membership Inspiration Session on 19 Sep 2025
+2026-05-02 14:58:29,352 - email_client - INFO - New email detected: Call for Nominations for 2025 MGA Individual Awards
+2026-05-02 14:58:29,903 - email_client - INFO - New email detected: Recommended: What is Data Science?
+2026-05-02 14:58:30,342 - email_client - INFO - New email detected: [CodePen Spark] Infinite Scroll, Laser Beams, and GSAP Animation Tips
+2026-05-02 14:58:30,675 - email_client - INFO - New email detected: IEEE R10 Newsletter August 2025 | Volume 26 Issue 3
+2026-05-02 14:58:31,248 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 14:58:31,945 - email_client - INFO - New email detected: Robotics News
+2026-05-02 14:58:32,364 - email_client - INFO - New email detected: What will your success story be?
+2026-05-02 14:58:32,803 - email_client - INFO - New email detected: And, you're ChAIned! 🔗
+2026-05-02 14:58:33,204 - email_client - INFO - New email detected: PreXtreme - Register Your Team Now to Be Eligible
+2026-05-02 14:58:33,549 - email_client - INFO - New email detected: Lecture on "Digital Twins: Concept and Applications" organized by IEEE WIE, India Council
+2026-05-02 14:58:34,137 - email_client - INFO - New email detected: Optimize your profile and command attention 🤩
+2026-05-02 14:58:34,467 - email_client - INFO - New email detected: IEEE India Council Awards - Call for Nominations
+2026-05-02 14:58:34,831 - email_client - INFO - New email detected: IEEE Xplore Author Alert - Anuradha M. Annaswamy
+2026-05-02 14:58:35,170 - email_client - INFO - New email detected: Invitation to Interview for: Native Speakers of Tamil – Talent Bench for Future Managed Services Recording Projects
+2026-05-02 14:58:35,625 - email_client - INFO - New email detected: 💰 ₹7,999/year for unlimited access to Meta courses
+2026-05-02 14:58:35,970 - email_client - INFO - New email detected: Register Now for AISYWLC 2025 - Hosted by IEEE Gujarat Section
+2026-05-02 14:58:36,414 - email_client - INFO - New email detected: Stronger Chatbot Guardrails, Weaker Google Monopoly, AI-Assisted
+ Education, 10 Million Tokens of Context
+2026-05-02 14:58:36,816 - email_client - INFO - New email detected: Reminder: COMSNETS 2026 Call for Papers | Deadline Extended
+2026-05-02 14:58:37,229 - email_client - INFO - New email detected: Reimagined IEEE Laureate Forum: Nominate Now!
+2026-05-02 14:58:37,665 - email_client - INFO - New email detected: New for you: Machine Learning with Scikit-learn, PyTorch & Hugging Face
+2026-05-02 14:58:37,988 - email_client - INFO - New email detected: Reminder: Register Now for AISYWLC 2025 - Hosted by IEEE Gujarat Section
+2026-05-02 14:58:38,414 - email_client - INFO - New email detected: IEEE India Council Annual General Meeting 2025
+2026-05-02 14:58:38,811 - email_client - INFO - New email detected: Recommended: What is Data Science?
+2026-05-02 14:58:39,175 - email_client - INFO - New email detected: Reminder: IEEE Spectrum September Issue Now Available
+2026-05-02 14:58:39,532 - email_client - INFO - New email detected: AI Dev 25 x NYC: Announcing our speakers!
+2026-05-02 14:58:39,906 - email_client - INFO - New email detected: CSS Debugging, WebGL Refraction, and Anchor Positioning
+2026-05-02 14:58:40,232 - email_client - INFO - New email detected: Invitation: R10 Horizon#2 Webinar: Membership Inspiration Session on 19 Sep 2025
+2026-05-02 14:58:40,579 - email_client - INFO - New email detected: CALL FOR ABSTRACTS - Conference on Artificial Intelligence - ConfAI 2025
+2026-05-02 14:58:41,140 - email_client - INFO - New email detected: AI Alert
+2026-05-02 14:58:41,574 - email_client - INFO - New email detected: 6th IEEE Bangalore Humanitarian Technology Conference (BHTC) 2026 - Extended Deadline
+2026-05-02 14:58:41,986 - email_client - INFO - New email detected: Polish your profile and snag the spotlight 🤩
+2026-05-02 14:58:42,357 - email_client - INFO - New email detected: IEEE International Conference on Sustainable and Futuristic Technologies 2026 (ICSFT-2026)
+2026-05-02 14:58:42,964 - email_client - INFO - New email detected: Competition Launch: Hull Tactical Market Prediction
+2026-05-02 14:58:43,418 - email_client - INFO - New email detected: BHTC 2026 - Extended Date
+2026-05-02 14:58:43,918 - email_client - INFO - New email detected: Project Version Pinning + Improved Accessibility (Plus Reminder, Plan Changes Live Tomorrow)
+2026-05-02 14:58:44,275 - email_client - INFO - New email detected: IEEE Xplore Author Alert - Anuradha Annaswamy
+2026-05-02 14:58:44,666 - email_client - INFO - New email detected: Congrats! You’re in.
+2026-05-02 14:58:45,050 - email_client - INFO - New email detected: Get inspired: Coursera Plus for ₹7,999/year ending soon
+2026-05-02 14:58:45,440 - email_client - INFO - New email detected: Jayaragul, 17 freelancers share how they built thriving careers
+2026-05-02 14:58:45,791 - email_client - INFO - New email detected: Build your own Deep Agent – New Academy Course
+2026-05-02 14:58:46,142 - email_client - INFO - New email detected: More ChatGPT, now for ₹399
+2026-05-02 14:58:46,567 - email_client - INFO - New email detected: Drone Swarms Go To War, States Ban AI Mental-Health Treatments,
+ Qwen3-Next Accelerates, Transformers Get Energized
+2026-05-02 14:58:46,973 - email_client - INFO - New email detected: New for you: Artificial Intelligence with Python: Foundations to Projects
+2026-05-02 14:58:47,357 - email_client - INFO - New email detected: Last Call! Coursera Plus for ₹7,999/year
+2026-05-02 14:58:47,711 - email_client - INFO - New email detected: Call for Applications -IEEE WiE- Shri Pralhad P Chhabria Awards 2025
+2026-05-02 14:58:48,044 - email_client - INFO - New email detected: Lead2Next: A Lecture Series on Leadership, Innovation and Ethics (EPISODE 4)
+2026-05-02 14:58:48,442 - email_client - INFO - New email detected: Recommended: What is Data Science?
+2026-05-02 14:58:49,221 - email_client - INFO - New email detected: Competition Launch: MABe Challenge - Social Action Recognition in Mice
+2026-05-02 14:58:49,623 - email_client - INFO - New email detected: [CodePen Spark] Sweet Scrolling and CSS Solutions
+2026-05-02 14:58:50,189 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 14:58:50,591 - email_client - INFO - New email detected: Robotics News
+2026-05-02 14:58:50,937 - email_client - INFO - New email detected: 7th ICECIE'2025 Call for Papers! Pattaya, Thailand (Deadline Extended)
+2026-05-02 14:58:51,279 - email_client - INFO - New email detected: Register for Our 5-Day AI Agents Intensive Course With Google
+2026-05-02 14:58:51,656 - email_client - INFO - New email detected: Add certifications and projects to win more work
+2026-05-02 14:58:52,020 - email_client - INFO - New email detected: IEEE Xplore Author Alert - Anuradha Annaswamy
+2026-05-02 14:58:52,497 - email_client - INFO - New email detected: Gain an edge by exploring these resources
+2026-05-02 14:58:52,968 - email_client - INFO - New email detected: AI Agents Spend Money, Online Betting Automates, ChatGPT Users
+ Shift, Reinforcement Learning Accelerates
+2026-05-02 14:58:53,380 - email_client - INFO - New email detected: Your path to AI leadership starts here
+2026-05-02 14:58:53,791 - email_client - INFO - New email detected: Your special-access series is inside! (2/4)
+2026-05-02 14:58:54,119 - email_client - INFO - New email detected: Call for Papers - IEEE Technically Co-Sponsored 3rd International Conference, AKGEC2026
+2026-05-02 14:58:54,501 - email_client - INFO - New email detected: New for you: GenAI Data and Analytics Academy
+2026-05-02 14:58:54,913 - email_client - INFO - New email detected: Earn a Google professional certificate in Data Analytics 📊
+2026-05-02 14:58:55,327 - email_client - INFO - New email detected: Presentation shared with you: ‘SIH2025-IDEA-Presentation-Format (2)’
+2026-05-02 14:58:55,664 - email_client - INFO - New email detected: Presentation shared with you: ‘SIH2025-IDEA-Presentation-Format (2)’
+2026-05-02 14:58:56,003 - email_client - INFO - New email detected: Launch: NFL Big Data Bowl 2026 - Prediction and Analytics
+2026-05-02 14:58:56,383 - email_client - INFO - New email detected: [CodePen Spark] Typed Arithmetic, Popover Pips, and Squircle Thoughts
+2026-05-02 14:58:56,809 - email_client - INFO - New email detected: Recommended: What is Data Science?
+2026-05-02 14:58:57,317 - email_client - INFO - New email detected: 
+2026-05-02 14:58:57,640 - email_client - INFO - New email detected: IEEE India Council-PGCIL Awards Nomination submission 2025
+2026-05-02 14:58:58,017 - email_client - INFO - New email detected: [September] Middleware in LangChain 1.0 alpha and designing agent
+ runtime
+2026-05-02 14:58:58,398 - email_client - INFO - New email detected: AI Alert
+2026-05-02 14:58:58,746 - email_client - INFO - New email detected: You’re now using Gemini on web
+2026-05-02 14:58:59,100 - email_client - INFO - New email detected: IEEE Spectrum October Issue Now Available
+2026-05-02 14:58:59,488 - email_client - INFO - New email detected: IEEE Xplore Author Alert - Anuradha Annaswamy
+2026-05-02 14:58:59,815 - email_client - INFO - New email detected: Action needed: Your profile is no longer appearing in client searches
+2026-05-02 14:59:00,267 - email_client - INFO - New email detected: Hey JAYARAGUL, welcome to Gemini
+2026-05-02 14:59:00,597 - email_client - INFO - New email detected: [Action Required] Switch to gemini-embedding-001 as soon as possible
+2026-05-02 14:59:00,922 - email_client - INFO - New email detected: Bulk Registration Offer for AISYWLC 2025 - Special Discount
+2026-05-02 14:59:01,360 - email_client - INFO - New email detected: OpenAI’s Trillion-Dollar Bet, Generating Viruses, Modeling Planet Earth, Paying for Training Data
+2026-05-02 14:59:01,947 - email_client - INFO - New email detected: Your future in AI engineering starts here
+2026-05-02 14:59:02,408 - email_client - INFO - New email detected: New Gemini 2.5 Flash and Flash-Lite models just shipped
+2026-05-02 14:59:02,833 - email_client - INFO - New email detected: New for you: Machine Learning with Scikit-learn, PyTorch & Hugging Face
+2026-05-02 14:59:03,225 - email_client - INFO - New email detected: Your special-access series continues! (3/4)
+2026-05-02 14:59:03,560 - email_client - INFO - New email detected: 🌍 Sustainability of Sustainability - Join the SDG 17 Session!
+2026-05-02 14:59:03,880 - email_client - INFO - New email detected: New login to your xAI account
+2026-05-02 14:59:04,198 - email_client - INFO - New email detected: Verify your new Amazon account
+2026-05-02 14:59:04,708 - email_client - INFO - New email detected: Understanding the 4 Main Approaches to LLM Evaluation (From Scratch)
+2026-05-02 14:59:05,039 - email_client - INFO - New email detected: Lecture Series on "Pressing Technological Challenges and Women in Engineering"
+2026-05-02 14:59:06,133 - email_client - INFO - New email detected: 
+2026-05-02 14:59:06,660 - email_client - INFO - New email detected: Recommended: What is Data Science?
+2026-05-02 14:59:07,299 - email_client - INFO - New email detected: Color Temperature, Resizable Slides, and Mathtober Begins
+2026-05-02 14:59:07,636 - email_client - INFO - New email detected: IEEE India Council Awards - Call for Nominations: Last date 10th October 2025
+2026-05-02 14:59:08,038 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 14:59:08,470 - email_client - INFO - New email detected: Jayaragul, Your IEEE Day Special Edition Member Benefits Bulletin
+ is Here!
+2026-05-02 14:59:08,845 - email_client - INFO - New email detected: Robotics News
+2026-05-02 14:59:09,160 - email_client - INFO - New email detected: https://github.com/aishwaryanr/awesome-generative-ai-guide and
+ https://github.com/microsoft/ai-agents-for-beginners scrap this 2 sites, i
+ need to generate an linkdin post that must have , thes are are the things i
+ learnt for agents , explain what are the frame woks availabe like smol agents
+ , crew ai , lang chan like opensource resources i am working on in agents
+ https://medium.com/@vinitgela/the-rise-of-ai-agents-91f93379c0c8 ,
+ https://medium.com/@theyashwanthsai/i-have-built-around-300-agents-worked-at-5-startups-heres-what-i-learnt-about-ai-agent-e911ffa62682
+ , use this blogs and add insites from the blogs so other will know i have
+ written on my own based on this and ,,, explain what are important topics to
+ know in agents what beginer wont know and some experice about agents at lsat
+ and also some projects that can be automated bu agents and free learning
+ resources opensource .... I've organized them into categories for clarity,
+ prioritizing hands-on, open-source-focused l...
+2026-05-02 14:59:09,479 - email_client - INFO - New email detected: Bulk Registration Offer for AISYWLC 2025 - Special Discount
+2026-05-02 14:59:09,835 - email_client - INFO - New email detected: ICEdge 2025 Early Bird Registration(Hurry Now)|Research Forum|Student Travel Grant Award
+2026-05-02 14:59:10,269 - email_client - INFO - New email detected: October's Cybersecurity & Sustainability Spotlights with Stanford Online
+2026-05-02 14:59:11,369 - email_client - INFO - New email detected: The stage is set for TCS CodeVita Season 13 Round 1 Qualifiers for Zone 1
+ starts soon.
+2026-05-02 14:59:11,703 - email_client - INFO - New email detected: Build Your Own AI Agent - Join the 5-Day AI Agents Intensive Course
+ With Google 
+2026-05-02 14:59:12,070 - email_client - INFO - New email detected: IEEE Xplore Author Alert - Anuradha Annaswamy
+2026-05-02 14:59:13,500 - email_client - INFO - New email detected: Important Resources for TCS CodeVita Season 13
+2026-05-02 14:59:13,875 - email_client - INFO - New email detected: IEEE Students Newsletter: Don’t Miss the IEEEXtreme 19.0 MasterClass
+2026-05-02 14:59:14,258 - email_client - INFO - New email detected: 💪 Unleash your SQL superpowers with Microsoft
+2026-05-02 14:59:14,577 - email_client - INFO - New email detected: AISYWLC CULTURAL NIGHT PARTICIPATION
+2026-05-02 14:59:14,973 - email_client - INFO - New email detected: Claude Levels Up, Qwen3 Proliferates, Big AI Diversifies Product
+ Lines, LoRA Adapters on Tap
+2026-05-02 14:59:15,298 - email_client - INFO - New email detected: IEEE India Council Awards - Call for Nominations: Last date extended to 25th October 2025
+2026-05-02 14:59:15,656 - email_client - INFO - New email detected: IEEE India Council-PGCIL Awards Nomination submission 2025 - Deadline Extended
+2026-05-02 14:59:16,032 - email_client - INFO - New email detected: New for you: AI for Executives
+2026-05-02 14:59:16,424 - email_client - INFO - New email detected: Final issue: special-access series (4/4)
+2026-05-02 14:59:16,837 - email_client - INFO - New email detected: ⏳ 24 Hours Left! Register Now for IEEEXtreme — IEEE’s Biggest Coding Showdown
+2026-05-02 14:59:17,287 - email_client - INFO - New email detected: Recommended: What is Data Science?
+2026-05-02 14:59:17,633 - email_client - INFO - New email detected: Sad 404s, Juicy WebGL, and a Halftone Reveal
+2026-05-02 14:59:17,970 - email_client - INFO - New email detected: Call for Papers | ICIITCEE- 2026
+2026-05-02 14:59:18,306 - email_client - INFO - New email detected: AI Dev 25 x NYC: More speakers, bigger venue, one month to go!
+2026-05-02 14:59:18,643 - email_client - INFO - New email detected: Deadline Extended: Register for IEEEXtreme 19.0 by 21 October
+2026-05-02 14:59:19,054 - email_client - INFO - New email detected: 🎊 Diwali Special: New career skills for ₹7,999/year
+2026-05-02 14:59:19,490 - email_client - INFO - New email detected: AI Alert
+2026-05-02 14:59:19,819 - email_client - INFO - New email detected: Update on 2025 IEEE Madras Section Election
+2026-05-02 14:59:20,172 - email_client - INFO - New email detected: [CodePen Spark] Big if()s and Custom Functions
+2026-05-02 14:59:20,637 - email_client - INFO - New email detected: Jill I. Gostin is 2026 IEEE President-Elect
+2026-05-02 14:59:21,031 - email_client - INFO - New email detected: Jayaragul, here's how to land your first jobs faster
+2026-05-02 14:59:21,406 - email_client - INFO - New email detected: Learn to turn complex data into action with Google
+2026-05-02 14:59:21,872 - email_client - INFO - New email detected: Competition Launch: CAFA 6 Protein Function Prediction
+2026-05-02 14:59:22,298 - email_client - INFO - New email detected: DeepSeek Cuts Inference Costs, OpenAI Tightens Ties with AMD,
+ Thinking Machines Simplifies Fine-Tuning, Robots Improve Spatial Awareness
+2026-05-02 14:59:22,794 - email_client - INFO - New email detected: Lead2Next Lecture Series (Episode 5)
+2026-05-02 14:59:23,182 - email_client - INFO - New email detected: New for you: Python Developer: From Basics to Case Studies
+2026-05-02 14:59:23,508 - email_client - INFO - New email detected: Competition Wrap-Up: Stanford RNA 3D Folding 
+2026-05-02 14:59:23,864 - email_client - INFO - New email detected: Ask anything – really
+2026-05-02 14:59:24,275 - email_client - INFO - New email detected: Explore a different path to a degree with MOOCs on Coursera
+2026-05-02 14:59:24,646 - email_client - INFO - New email detected: Just shipped: New API key page, playground revamp, and more!
+2026-05-02 14:59:24,989 - email_client - INFO - New email detected: [CodePen Spark] Three.js Depths and Forum Answers
+2026-05-02 14:59:25,373 - email_client - INFO - New email detected: Final Hours to Register for IEEEXtreme 19.0 — Deadline: 21 October
+2026-05-02 14:59:25,768 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 14:59:26,144 - email_client - INFO - New email detected: Robotics News
+2026-05-02 14:59:26,495 - email_client - INFO - New email detected: Security alert
+2026-05-02 14:59:26,814 - email_client - INFO - New email detected: Recovery email verified for your Google Account
+2026-05-02 14:59:27,130 - email_client - INFO - New email detected: Your Google Account was recovered successfully
+2026-05-02 14:59:27,462 - email_client - INFO - New email detected: Security alert
+2026-05-02 14:59:27,781 - email_client - INFO - New email detected: Security alert
+2026-05-02 14:59:28,099 - email_client - INFO - New email detected: Share Request for research pappers
+2026-05-02 14:59:28,430 - email_client - INFO - New email detected: LangChain raises $125M to build the platform for agent engineering
+2026-05-02 14:59:28,749 - email_client - INFO - New email detected: New login to your xAI account
+2026-05-02 14:59:29,071 - email_client - INFO - New email detected: New login to your xAI account
+2026-05-02 14:59:29,479 - email_client - INFO - New email detected: IEEE STEM Summit begins tomorrow
+2026-05-02 14:59:29,812 - email_client - INFO - New email detected: Competition Launch: PhysioNet - Digitization of ECG Images
+2026-05-02 14:59:30,209 - email_client - INFO - New email detected: Ticket9 | Event Ticket is Confirmed! 🎉
+2026-05-02 14:59:30,541 - email_client - INFO - New email detected: Payment successful for Ticket 9
+2026-05-02 14:59:31,086 - email_client - INFO - New email detected: Registration Confirmed for IEEE STEM Summit 2025, on October 23rd
+ 2025 8:00 AM EDT
+2026-05-02 14:59:31,480 - email_client - INFO - New email detected: 🤖 Top AI courses for data pros — Google, IBM & more
+2026-05-02 14:59:31,892 - email_client - INFO - New email detected: Ling-1T Leads Non-Reasoning Performance, MCP Poses Security Risks,
+ California Regulates AI, Auto-Tune for Agentic Prompts
+2026-05-02 14:59:32,247 - email_client - INFO - New email detected: Competition Launch: Recod.ai/LUC - Scientific Image Forgery Detection
+2026-05-02 14:59:32,603 - email_client - INFO - New email detected: 🌟Ends today! Coursera Plus for ₹7,999/year 
+2026-05-02 14:59:32,953 - email_client - INFO - New email detected: Day Two of the IEEE STEM Summit begins in 1 hour
+2026-05-02 14:59:33,285 - email_client - INFO - New email detected: Call for Papers: 2026 IEEE 4th International Conference on PARC
+2026-05-02 14:59:33,615 - email_client - INFO - New email detected: Call for Papers | IEEE Sponsored AKGEC2026 | Submission Date Extended to 15 Nov 2025
+2026-05-02 14:59:33,956 - email_client - INFO - New email detected: IC WIE lecture Series- Towards Net-Zero: Transforming the Global Energy Landscape"
+2026-05-02 14:59:34,314 - email_client - INFO - New email detected: Thank you for participating in STEM Summit 2025
+2026-05-02 14:59:34,713 - email_client - INFO - New email detected: IEEE ICEdge Conference, Dec 18-20 | Early-Bird Registration Extended to Oct 29|HURRY Now!
+2026-05-02 14:59:35,077 - email_client - INFO - New email detected: Ready for what’s next in your career? We are.
+2026-05-02 14:59:35,433 - email_client - INFO - New email detected: IEEE Future Networks World Forum 2025 (FNWF 2025)
+2026-05-02 14:59:35,815 - email_client - INFO - New email detected: Recommended: What is Data Science?
+2026-05-02 14:59:36,171 - email_client - INFO - New email detected: 851751 is your Substack verification code
+2026-05-02 14:59:36,663 - email_client - INFO - New email detected: Cool Curves, HTML Details, and a Gel Slider
+2026-05-02 14:59:37,045 - email_client - INFO - New email detected: Introducing vibe coding in Google AI Studio
+2026-05-02 14:59:37,375 - email_client - INFO - New email detected: Failed production deployment on team 'jayaragul N's projects'
+2026-05-02 14:59:37,711 - email_client - INFO - New email detected: Failed production deployment on team 'jayaragul N's projects'
+2026-05-02 14:59:38,082 - email_client - INFO - New email detected: Failed production deployment on team 'jayaragul N's projects'
+2026-05-02 14:59:38,422 - email_client - INFO - New email detected: Failed preview deployment on team 'jayaragul N's projects'
+2026-05-02 14:59:38,738 - email_client - INFO - New email detected: Failed production deployment on team 'jayaragul N's projects'
+2026-05-02 14:59:39,061 - email_client - INFO - New email detected: Re:
+2026-05-02 14:59:39,389 - email_client - INFO - New email detected: New sign-in detected on your Vercel account
+2026-05-02 14:59:39,876 - email_client - INFO - New email detected: Still time to Nominate! 2025 Friend of MGA Awards
+2026-05-02 14:59:40,189 - email_client - INFO - New email detected: Re:
+2026-05-02 14:59:40,523 - email_client - INFO - New email detected: Competition Launch: CSIRO - Image2Biomass Prediction
+2026-05-02 14:59:40,838 - email_client - INFO - New email detected: Still time to Nominate! 2025 Friend of MGA Awards
+2026-05-02 14:59:41,175 - email_client - INFO - New email detected: [CodePen Spark] Dithering, Distortion, and Glitches
+2026-05-02 14:59:41,499 - email_client - INFO - New email detected: Security alert
+2026-05-02 14:59:41,880 - email_client - INFO - New email detected: New! Google People Management Essentials
+2026-05-02 14:59:42,290 - email_client - INFO - New email detected: Monsters of AI: AI Psychosis, Lethal Drones, Decaying Data,
+ Speculative Bubbles
+2026-05-02 14:59:42,617 - email_client - INFO - New email detected: IEEE India Council Achieves Record Membership Milestone - Thank You!
+2026-05-02 14:59:42,992 - email_client - INFO - New email detected: New for you: Introduction to PartyRock
+2026-05-02 14:59:43,346 - email_client - INFO - New email detected: [October] LangChain & LangGraph 1.0s, Insights Agent, a new no code agent builder, and more 
+2026-05-02 14:59:43,671 - email_client - INFO - New email detected: srimathi s, Here’s your entry ticket for Open Source India
+2026-05-02 14:59:44,003 - email_client - INFO - New email detected: SCI2025 - Exclusive Invitation: Strategic Partnership at Supercomputing India 2025
+2026-05-02 14:59:44,379 - email_client - INFO - New email detected: Recommended: Neural Networks and Deep Learning
+2026-05-02 14:59:44,724 - email_client - INFO - New email detected: Security alert
+2026-05-02 14:59:45,048 - email_client - INFO - New email detected: Microsoft account password change
+2026-05-02 14:59:45,381 - email_client - INFO - New email detected: GitHub Copilot: What’s in your free plan 🤖
+2026-05-02 14:59:45,727 - email_client - INFO - New email detected: IEEE Spectrum November Issue Now Available
+2026-05-02 14:59:46,086 - email_client - INFO - New email detected: [CodePen Spark] Custom Properties, Card Marquees, and Cool Carets
+2026-05-02 14:59:53,401 - root - INFO - Logging initialized.
+2026-05-02 14:59:53,401 - __main__ - INFO - .env loaded from: R:\PROJECTS_GENOR\maily\email_sender\.env
+2026-05-02 14:59:53,402 - database - INFO - Database initialized successfully.
+2026-05-02 14:59:53,403 - __main__ - INFO - Agent started with interval: 60 seconds
+2026-05-02 14:59:53,403 - __main__ - INFO - Gemini model configured: gemini-2.5-flash-lite
+2026-05-02 14:59:53,403 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 14:59:53,403 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 14:59:54,728 - email_client - INFO - IMAP connection successful
+2026-05-02 14:59:55,422 - email_client - INFO - New email detected: Supreme Spirals
+2026-05-02 14:59:55,721 - email_client - INFO - New email detected: Meet the 2026 IEEE President-Elect Candidates Forum
+2026-05-02 14:59:56,034 - email_client - INFO - New email detected: Kaggle Benchmarks: Introducing Community-Driven Evaluation
+2026-05-02 14:59:56,390 - email_client - INFO - New email detected: Competition Launch: Jigsaw - Agile Community Rules Classification
+2026-05-02 14:59:56,824 - email_client - INFO - New email detected: Call for Papers | ICDDS 2025 | IIT Dharwad, India
+2026-05-02 14:59:57,274 - email_client - INFO - New email detected: Product Update: Branching Improvements, Bulk User Management, Focus Borders + More
+2026-05-02 14:59:57,676 - email_client - INFO - New email detected: New to SQL? Start here with Microsoft ➡️
+2026-05-02 14:59:58,017 - email_client - INFO - New email detected: New for you: AI-900 - Azure AI Fundamentals and Two Practice Tests
+2026-05-02 14:59:58,334 - email_client - INFO - New email detected: Dr. Kalam's 10th Memorial Observance: Keynote Talk, Hackathon & Free Internship
+2026-05-02 14:59:58,618 - email_client - INFO - New email detected: Dr. Kalam's 10th Memorial Observance: Keynote Talk, Hackathon , Internship
+2026-05-02 14:59:58,962 - email_client - INFO - New email detected: Masterclass on cloud essentials | Register now
+2026-05-02 14:59:59,251 - email_client - INFO - New email detected: Call for Papers - ICEI-2026 Deadline Extended
+2026-05-02 14:59:59,532 - email_client - INFO - New email detected: IEEE APSCON 2026: Call for Papers
+2026-05-02 14:59:59,833 - email_client - INFO - New email detected: IEEE ICEdge Call for Papers
+2026-05-02 15:00:00,122 - email_client - INFO - New email detected: Competition Launch: Mitsui & Co. Commodity Prediction
+2026-05-02 15:00:00,436 - email_client - INFO - New email detected: Reminder - Register for the Second Session of the Meet the 2026
+ IEEE President-Elect Candidates Forum on 4 August 2025, 17:30 AEST (7:30
+ UTC)
+2026-05-02 15:00:01,055 - email_client - INFO - New email detected: Recommended: Supervised Machine Learning: Regression and Classification
+2026-05-02 15:00:01,391 - email_client - INFO - New email detected: [CodePen Spark] Articles in Style
+2026-05-02 15:00:01,746 - email_client - INFO - New email detected: Make progress in 60 minutes!
+2026-05-02 15:00:02,181 - email_client - INFO - New email detected: Robotics News
+2026-05-02 15:00:02,667 - email_client - INFO - New email detected: Lead2Next: A Lecture Series on Leadership, Innovation and Ethics (EPISODE 2)
+2026-05-02 15:01:11,891 - root - INFO - Logging initialized.
+2026-05-02 15:01:11,892 - __main__ - INFO - .env loaded from: R:\PROJECTS_GENOR\maily\email_sender\.env
+2026-05-02 15:01:11,893 - database - INFO - Database initialized successfully.
+2026-05-02 15:01:11,893 - __main__ - INFO - Agent started with interval: 60 seconds
+2026-05-02 15:01:11,894 - __main__ - INFO - Gemini model configured: gemini-2.5-flash-lite
+2026-05-02 15:01:11,894 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:01:11,894 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:01:14,214 - email_client - INFO - IMAP connection successful
+2026-05-02 15:01:15,076 - email_client - INFO - New email detected: Supreme Spirals
+2026-05-02 15:01:15,458 - email_client - INFO - New email detected: Meet the 2026 IEEE President-Elect Candidates Forum
+2026-05-02 15:01:15,882 - email_client - INFO - New email detected: Kaggle Benchmarks: Introducing Community-Driven Evaluation
+2026-05-02 15:01:16,396 - email_client - INFO - New email detected: Competition Launch: Jigsaw - Agile Community Rules Classification
+2026-05-02 15:01:16,864 - email_client - INFO - New email detected: Call for Papers | ICDDS 2025 | IIT Dharwad, India
+2026-05-02 15:01:17,547 - email_client - INFO - New email detected: Product Update: Branching Improvements, Bulk User Management, Focus Borders + More
+2026-05-02 15:01:18,084 - email_client - INFO - New email detected: New to SQL? Start here with Microsoft ➡️
+2026-05-02 15:01:18,524 - email_client - INFO - New email detected: New for you: AI-900 - Azure AI Fundamentals and Two Practice Tests
+2026-05-02 15:01:18,898 - email_client - INFO - New email detected: Dr. Kalam's 10th Memorial Observance: Keynote Talk, Hackathon & Free Internship
+2026-05-02 15:01:19,359 - email_client - INFO - New email detected: Dr. Kalam's 10th Memorial Observance: Keynote Talk, Hackathon , Internship
+2026-05-02 15:01:19,810 - email_client - INFO - New email detected: Masterclass on cloud essentials | Register now
+2026-05-02 15:01:20,205 - email_client - INFO - New email detected: Call for Papers - ICEI-2026 Deadline Extended
+2026-05-02 15:01:20,602 - email_client - INFO - New email detected: IEEE APSCON 2026: Call for Papers
+2026-05-02 15:01:21,035 - email_client - INFO - New email detected: IEEE ICEdge Call for Papers
+2026-05-02 15:01:21,472 - email_client - INFO - New email detected: Competition Launch: Mitsui & Co. Commodity Prediction
+2026-05-02 15:01:22,071 - email_client - INFO - New email detected: Reminder - Register for the Second Session of the Meet the 2026
+ IEEE President-Elect Candidates Forum on 4 August 2025, 17:30 AEST (7:30
+ UTC)
+2026-05-02 15:01:22,663 - email_client - INFO - New email detected: Recommended: Supervised Machine Learning: Regression and Classification
+2026-05-02 15:01:23,022 - email_client - INFO - New email detected: [CodePen Spark] Articles in Style
+2026-05-02 15:01:23,543 - email_client - INFO - New email detected: Make progress in 60 minutes!
+2026-05-02 15:01:24,087 - email_client - INFO - New email detected: Robotics News
+2026-05-02 15:01:24,450 - email_client - INFO - New email detected: Lead2Next: A Lecture Series on Leadership, Innovation and Ethics (EPISODE 2)
+2026-05-02 15:01:24,832 - email_client - INFO - New email detected: srimathi s: Change Password @Open Source India
+2026-05-02 15:01:25,175 - email_client - INFO - New email detected: srimathi s: Change Password @Open Source India
+2026-05-02 15:01:25,638 - email_client - INFO - New email detected: Get access to Google AI Pro for 3 months
+2026-05-02 15:01:26,122 - email_client - INFO - New email detected: Trump Resets AI Policy, Qwen3’s Agentic Advance, U.S. Chips for China, The Trouble With AI Friends
+2026-05-02 15:01:26,532 - email_client - INFO - New email detected: Call for Papers: AMICT 2025 @ Hybrid Mode
+2026-05-02 15:01:26,918 - email_client - INFO - New email detected: [Final Submission Deadline 31 August 2025] [HRD Claimable] Virtual Conference: GECOST 2025
+2026-05-02 15:01:27,614 - email_client - INFO - New email detected: IEEE Spectrum August Issue Now Available
+2026-05-02 15:01:28,000 - email_client - INFO - New email detected: New for you: Mastering NLP: Tokenization, Sentiment Analysis & Neural MT
+2026-05-02 15:01:28,458 - email_client - INFO - New email detected: Nominate yourself for a Community Award at FFDC 2025
+2026-05-02 15:01:28,837 - email_client - INFO - New email detected: Turn obstacles into opportunities with Stanford Online
+2026-05-02 15:01:29,226 - email_client - INFO - New email detected: Submit your app to the FFDC 2025 Community Awards (and join us in San Francisco!)
+2026-05-02 15:01:29,625 - email_client - INFO - New email detected: Recommended: Deep Learning
+2026-05-02 15:01:29,968 - email_client - INFO - New email detected: Introducing Kaggle Game Arena: Where AI Models Compete
+2026-05-02 15:01:30,362 - email_client - INFO - New email detected: [CodePen Spark] You're Muted
+2026-05-02 15:01:30,774 - email_client - INFO - New email detected: [You’re Invited] Free Virtual IEEE Authorship and Open Access Symposium
+2026-05-02 15:01:31,240 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 15:01:31,607 - email_client - INFO - New email detected: AISYWLC 2025 - Be the Face of IEEE in Your Section | Ambassador Applications Now Open
+2026-05-02 15:01:33,262 - email_client - INFO - New email detected: IEEE Technical Activities Spotlight Digest Q3 2025
+2026-05-02 15:01:34,006 - email_client - INFO - New email detected: AI Alert
+2026-05-02 15:01:34,492 - email_client - INFO - New email detected: Webinar on 'IEEE Awards -Recognizing Members' Contribution'
+2026-05-02 15:01:35,487 - email_client - INFO - New email detected: Jayaragul, Your August Member Benefits Bulletin is Here!
+2026-05-02 15:01:35,995 - email_client - INFO - New email detected: What's New in FlutterFlow - Rebuild Action and Preview Custom Date Formats
+2026-05-02 15:01:36,388 - email_client - INFO - New email detected: Competition Launch: NeurIPS 2025 - Google Code Golf Championship
+2026-05-02 15:01:37,241 - email_client - INFO - New email detected: Data science skills that get you hired
+2026-05-02 15:01:37,824 - email_client - INFO - New email detected: Competition Launch: Open Model Red-Teaming Challenge
+2026-05-02 15:01:39,706 - email_client - INFO - New email detected: Open Agentic LLMs Proliferate, Robot Removes Gallbladders,
+ Reasoning Models Boost Emissions, OpenAI Re-Opens
+2026-05-02 15:01:40,112 - email_client - INFO - New email detected: New for you: Quick Start Guide to Large Language Models (LLMs)
+2026-05-02 15:01:40,498 - email_client - INFO - New email detected: Jayaragul, Veo 3 with native audio is now in the Gemini API
+2026-05-02 15:01:41,055 - email_client - INFO - New email detected: From GPT-2 to gpt-oss: Analyzing the Architectural Advances
+2026-05-02 15:01:41,522 - email_client - INFO - New email detected: Ends tomorrow! 3 months of Google AI Pro is still here.
+2026-05-02 15:01:42,293 - email_client - INFO - New email detected: Recommended: Google Data Analytics
+2026-05-02 15:01:42,899 - email_client - INFO - New email detected: Call for Nominations for 2025 MGA Individual Awards
+2026-05-02 15:01:43,267 - email_client - INFO - New email detected: Liquid Galleries, corner-shape, and Cat-ptcha
+2026-05-02 15:01:43,659 - email_client - INFO - New email detected: Invitation: 2026-2027 IEEE Region 11 Director-Elect Candidates Online Forum
+2026-05-02 15:01:44,140 - email_client - INFO - New email detected: Meet the Speakers at the IEEE Authorship and Open Access Symposium
+ on 4 September
+2026-05-02 15:01:44,643 - email_client - INFO - New email detected: Robotics News
+2026-05-02 15:01:45,001 - email_client - INFO - New email detected: CFP: Supercomputing India - SCI2025
+2026-05-02 15:01:45,340 - email_client - INFO - New email detected: Call for Papers - IEEE INDICON 2025 | Regenerative Intelligence | Submit by Aug 31, 2025
+2026-05-02 15:01:45,684 - email_client - INFO - New email detected: International Conference on Computing and Communications, 1-3 Sep 2025
+2026-05-02 15:01:46,103 - email_client - INFO - New email detected: Call for Papers: IEEE Global Conference for Advancement in Technology (GCAT)
+2026-05-02 15:01:46,973 - email_client - INFO - New email detected: 2025 Second IEEE International Conference for Women in Computing
+2026-05-02 15:01:47,392 - email_client - INFO - New email detected: Competition Launch: BigQuery AI - Building the Future of Data
+2026-05-02 15:01:47,956 - email_client - INFO - New email detected: Don't Miss Out on the IEEE Technical Activities Spotlight Digest Q3
+ 2025
+2026-05-02 15:01:48,318 - email_client - INFO - New email detected: [CodePen Spark] CSS attr() Has Super Powers Now
+2026-05-02 15:01:48,786 - email_client - INFO - New email detected: Students Newsletter: Global Coding Showdown Begins 25 October — Are You In?
+2026-05-02 15:01:49,187 - email_client - INFO - New email detected: IEEE Xplore Author Alert - Anuradha Annaswamy
+2026-05-02 15:01:49,518 - email_client - INFO - New email detected: 2025 Conference Leadership Workshop - New Delhi (11-12 sep 2025)
+2026-05-02 15:01:49,946 - email_client - INFO - New email detected: Take your Python data skills to the next level
+2026-05-02 15:01:50,361 - email_client - INFO - New email detected: From idea to app in minutes, meet Dreamflow
+2026-05-02 15:01:50,737 - email_client - INFO - New email detected: Build a Deep Research Agent – New Academy Course
+2026-05-02 15:01:51,205 - email_client - INFO - New email detected: GPT-5’s Rough Takeoff, AI Video Blockbusters, India's Homegrown LLMs, Synthetic Data Generation
+2026-05-02 15:01:51,605 - email_client - INFO - New email detected: [CfP] 8th IEEE FNWF 2025 and CTU Challenge, 10-12 Nov Bangalore-India
+2026-05-02 15:01:51,939 - email_client - INFO - New email detected: IEEE RASSE 2025 - Special Guests, New Deadlines & Registration Rates
+2026-05-02 15:01:52,433 - email_client - INFO - New email detected: Reminder: IEEE Spectrum August Issue Now Available
+2026-05-02 15:01:52,785 - email_client - INFO - New email detected: Build GenAI app prototypes in hours instead of weeks! Join our new course
+2026-05-02 15:01:53,234 - email_client - INFO - New email detected: Autumn Awaits! Launch Your Graduate Education
+2026-05-02 15:01:53,595 - email_client - INFO - New email detected: Power Up Your Path: Career Growth, Courses & Connections
+2026-05-02 15:01:54,052 - email_client - INFO - New email detected: Recommended: Google Data Analytics
+2026-05-02 15:01:54,405 - email_client - INFO - New email detected: [LAST CHANCE] Free Live Webinar: IEEE Authorship and Open Access
+ Symposium
+2026-05-02 15:01:55,090 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 15:01:55,445 - email_client - INFO - New email detected: Lead2Next: A Lecture Series on Leadership, Innovation and Ethics (EPISODE 3)
+2026-05-02 15:01:55,950 - email_client - INFO - New email detected: AI Dev 25, hosted by Andrew Ng, heads to New York City! Early Bird
+ tickets now open
+2026-05-02 15:01:56,681 - email_client - INFO - New email detected: AI Alert
+2026-05-02 15:01:57,122 - email_client - INFO - New email detected: World Entrepreneurs' Day Online Celebration
+2026-05-02 15:01:57,561 - email_client - INFO - New email detected: Call for Papers, Special Sessions, Tutorials, Reviewers: IEEE ICBDS 2025
+2026-05-02 15:01:58,061 - email_client - INFO - New email detected: Steal these 3 AI prompts for your next Flutter app 🚀
+2026-05-02 15:01:58,520 - email_client - INFO - New email detected: The Second Session of the Meet the 2026 IEEE President-Elect
+ Candidates Forum Recording Now Available
+2026-05-02 15:01:58,891 - email_client - INFO - New email detected: [CodePen Spark] Custom Functions, Superb Shadows, and Infinite Loops
+2026-05-02 15:01:59,342 - email_client - INFO - New email detected: IEEE Xplore Author Alert - Anuradha M. Annaswamy
+2026-05-02 15:01:59,695 - email_client - INFO - New email detected: CFP - 2025 IEEE ICoDSE | Batam (Hybrid) | GenAI and Software Engineering
+2026-05-02 15:02:00,114 - email_client - INFO - New email detected: 🎉 Unlimited skills, ₹7,999/year for a limited time
+2026-05-02 15:02:00,556 - email_client - INFO - New email detected: China Questions Nvidia, When Models Memorize, Mixture of Video
+ Experts, OpenAI & Oracle Join Forces
+2026-05-02 15:02:01,174 - email_client - INFO - New email detected: New for you: Mathematical Foundations for Data Science and Analytics
+2026-05-02 15:02:01,847 - email_client - INFO - New email detected: 📲 Get promo updates on WhatsApp!
+2026-05-02 15:02:02,293 - email_client - INFO - New email detected: Flex your degree to fit your life: Marc’s CU Boulder story
+2026-05-02 15:02:02,947 - email_client - INFO - New email detected: Recommended: IBM Data Science
+2026-05-02 15:02:03,322 - email_client - INFO - New email detected: [Important Correction] Regarding to "DeepSeek API Upgraded to DeepSeek-V3.1 & Pricing Adjustment"
+2026-05-02 15:02:03,729 - email_client - INFO - New email detected: [CodePen Spark] Electric SVG, Layered Text, and Rubber Banding
+2026-05-02 15:02:04,102 - email_client - INFO - New email detected: Robotics News
+2026-05-02 15:02:04,457 - email_client - INFO - New email detected: 7th ICECIE'2025 Call for Papers! Pattaya, Thailand (Deadline Extended)
+2026-05-02 15:02:04,811 - email_client - INFO - New email detected: Call for Papers for GCWCN 2025
+2026-05-02 15:02:05,159 - email_client - INFO - New email detected: [Time is Running Out] Free Live Webinar: IEEE Authorship and Open
+ Access Symposium
+2026-05-02 15:02:05,520 - email_client - INFO - New email detected: The 2025 IEEE PES Innovative Smart Grid Technologies Asia (IEEE PES ISGT Asia 2025)
+2026-05-02 15:02:05,876 - email_client - INFO - New email detected: IEEE Xplore Author Alert - Anuradha M. Annaswamy
+2026-05-02 15:02:06,225 - email_client - INFO - New email detected: Explore Cybersecurity & Sustainability Opportunities with Stanford Online
+2026-05-02 15:02:06,606 - email_client - INFO - New email detected: The 2025 IEEE PES Innovative Smart Grid Technologies Asia (IEEE PES ISGT Asia 2025)
+2026-05-02 15:02:07,085 - email_client - INFO - New email detected: srimathi’s offer to Upgrade to Essentials/PRO with 40% off ends in a few days
+2026-05-02 15:02:07,568 - email_client - INFO - New email detected: 🔥 ₹7,999/year for Coursera Plus: Invest in your future
+2026-05-02 15:02:08,005 - email_client - INFO - New email detected: AI-Powered Phones Get Proactive, Robot Antelope Joins Herd, LLM
+ Environmental Impacts Get Measured
+2026-05-02 15:02:08,395 - email_client - INFO - New email detected: Check out nano-banana: our newest image generation model
+2026-05-02 15:02:08,778 - email_client - INFO - New email detected: Your IEEE Journey: Just the Beginning!
+2026-05-02 15:02:09,139 - email_client - INFO - New email detected: IEEE APSCON 2026: Call for Papers
+2026-05-02 15:02:09,527 - email_client - INFO - New email detected: IEEE Microwave World Leaders Conclave on 15-16 September 2025
+2026-05-02 15:02:09,931 - email_client - INFO - New email detected: New for you: Generative AI for Software Engineers & Developers
+2026-05-02 15:02:10,304 - email_client - INFO - New email detected: Reminder: IEEE Microwave World Leaders Conclave on 15-16 September 2025
+2026-05-02 15:02:10,663 - email_client - INFO - New email detected: 📲 Promo updates via WhatsApp!
+2026-05-02 15:02:11,049 - email_client - INFO - New email detected: CFP: 2025 IEEE International Biomedical Instrumentation and Technology Conference (IBITeC)
+2026-05-02 15:02:11,491 - email_client - INFO - New email detected: Recommended: What is Data Science?
+2026-05-02 15:02:12,238 - email_client - INFO - New email detected: IEEE Spectrum September Issue Now Available
+2026-05-02 15:02:12,728 - email_client - INFO - New email detected: [CodePen Spark] Trends, Tiles, and Typographic Tricks
+2026-05-02 15:02:13,169 - email_client - INFO - New email detected: Registrations Open - IEEE Bangalore Technology Conclave (BTC) 2025
+2026-05-02 15:02:13,542 - email_client - INFO - New email detected: Final Call : IEEE INCOWOCO 2025
+2026-05-02 15:02:13,974 - email_client - INFO - New email detected: ✅ You’re all set. What’s your best next step?
+2026-05-02 15:02:14,349 - email_client - INFO - New email detected: 📌 Mark Your Calendar: 5-Day AI Agents Intensive Course With Google
+2026-05-02 15:02:14,699 - email_client - INFO - New email detected: [Final Reminder] Free Live Event: IEEE Authorship and Open Access
+ Symposium
+2026-05-02 15:02:15,065 - email_client - INFO - New email detected: AI Alert
+2026-05-02 15:02:15,453 - email_client - INFO - New email detected: The wait is over! Your ‘Cracking Placements in 2025’ Masterclass starts soon >>
+2026-05-02 15:02:15,803 - email_client - INFO - New email detected: [August] Deep Agents, OpenSWE, 1.0 alphas, and global meetups
+2026-05-02 15:02:16,169 - email_client - INFO - New email detected: Reminder: Registrations Open - IEEE Bangalore Technology Conclave (BTC) 2025
+2026-05-02 15:02:16,603 - email_client - INFO - New email detected: Jayaragul, Your September Member Benefits Bulletin is Here!
+2026-05-02 15:02:17,117 - email_client - INFO - New email detected: Need some help? We’ve got you covered
+2026-05-02 15:02:17,595 - email_client - INFO - New email detected: 🔥 ₹7,999/year for 2025’s top courses
+2026-05-02 15:02:17,945 - email_client - INFO - New email detected: Hackathon Highlight: OpenAI to Z Challenge!
+2026-05-02 15:02:18,373 - email_client - INFO - New email detected: Gemini’s Environmental Impact, China’s Emerging AI Hub, Chatbot Job Interviews, Security For Agents
+2026-05-02 15:02:18,738 - email_client - INFO - New email detected: New for you: Generative AI for Developers: All you need to know!
+2026-05-02 15:02:19,161 - email_client - INFO - New email detected: Want to figure out a winning proposal approach?
+2026-05-02 15:02:19,574 - email_client - INFO - New email detected: IEEE PUNECON 2025 | 12-15 December 2025
+2026-05-02 15:02:19,919 - email_client - INFO - New email detected: Call for Nominations: IEEE India Council Awards 2025
+2026-05-02 15:02:20,279 - email_client - INFO - New email detected: Elevate your AI Expertise with these Stanford Courses and Resources
+2026-05-02 15:02:20,681 - email_client - INFO - New email detected: COMSNETS 2026 Call for Papers | Deadline Extended
+2026-05-02 15:02:21,041 - email_client - INFO - New email detected: Invitation: R10 Horizon#2 Webinar: Membership Inspiration Session on 19 Sep 2025
+2026-05-02 15:02:21,465 - email_client - INFO - New email detected: Call for Nominations for 2025 MGA Individual Awards
+2026-05-02 15:02:22,286 - email_client - INFO - New email detected: Recommended: What is Data Science?
+2026-05-02 15:02:22,747 - email_client - INFO - New email detected: [CodePen Spark] Infinite Scroll, Laser Beams, and GSAP Animation Tips
+2026-05-02 15:02:23,104 - email_client - INFO - New email detected: IEEE R10 Newsletter August 2025 | Volume 26 Issue 3
+2026-05-02 15:02:23,545 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 15:02:23,994 - email_client - INFO - New email detected: Robotics News
+2026-05-02 15:02:24,347 - email_client - INFO - New email detected: What will your success story be?
+2026-05-02 15:02:24,722 - email_client - INFO - New email detected: And, you're ChAIned! 🔗
+2026-05-02 15:02:25,068 - email_client - INFO - New email detected: PreXtreme - Register Your Team Now to Be Eligible
+2026-05-02 15:02:25,401 - email_client - INFO - New email detected: Lecture on "Digital Twins: Concept and Applications" organized by IEEE WIE, India Council
+2026-05-02 15:02:26,032 - email_client - INFO - New email detected: Optimize your profile and command attention 🤩
+2026-05-02 15:02:26,508 - email_client - INFO - New email detected: IEEE India Council Awards - Call for Nominations
+2026-05-02 15:02:26,924 - email_client - INFO - New email detected: IEEE Xplore Author Alert - Anuradha M. Annaswamy
+2026-05-02 15:02:27,388 - email_client - INFO - New email detected: Invitation to Interview for: Native Speakers of Tamil – Talent Bench for Future Managed Services Recording Projects
+2026-05-02 15:02:27,902 - email_client - INFO - New email detected: 💰 ₹7,999/year for unlimited access to Meta courses
+2026-05-02 15:02:28,310 - email_client - INFO - New email detected: Register Now for AISYWLC 2025 - Hosted by IEEE Gujarat Section
+2026-05-02 15:02:28,737 - email_client - INFO - New email detected: Stronger Chatbot Guardrails, Weaker Google Monopoly, AI-Assisted
+ Education, 10 Million Tokens of Context
+2026-05-02 15:02:29,075 - email_client - INFO - New email detected: Reminder: COMSNETS 2026 Call for Papers | Deadline Extended
+2026-05-02 15:02:29,439 - email_client - INFO - New email detected: Reimagined IEEE Laureate Forum: Nominate Now!
+2026-05-02 15:02:29,907 - email_client - INFO - New email detected: New for you: Machine Learning with Scikit-learn, PyTorch & Hugging Face
+2026-05-02 15:02:30,246 - email_client - INFO - New email detected: Reminder: Register Now for AISYWLC 2025 - Hosted by IEEE Gujarat Section
+2026-05-02 15:02:30,585 - email_client - INFO - New email detected: IEEE India Council Annual General Meeting 2025
+2026-05-02 15:02:30,988 - email_client - INFO - New email detected: Recommended: What is Data Science?
+2026-05-02 15:02:31,384 - email_client - INFO - New email detected: Reminder: IEEE Spectrum September Issue Now Available
+2026-05-02 15:02:31,895 - email_client - INFO - New email detected: AI Dev 25 x NYC: Announcing our speakers!
+2026-05-02 15:02:32,269 - email_client - INFO - New email detected: CSS Debugging, WebGL Refraction, and Anchor Positioning
+2026-05-02 15:02:32,711 - email_client - INFO - New email detected: Invitation: R10 Horizon#2 Webinar: Membership Inspiration Session on 19 Sep 2025
+2026-05-02 15:02:33,150 - email_client - INFO - New email detected: CALL FOR ABSTRACTS - Conference on Artificial Intelligence - ConfAI 2025
+2026-05-02 15:02:33,524 - email_client - INFO - New email detected: AI Alert
+2026-05-02 15:02:33,876 - email_client - INFO - New email detected: 6th IEEE Bangalore Humanitarian Technology Conference (BHTC) 2026 - Extended Deadline
+2026-05-02 15:02:34,256 - email_client - INFO - New email detected: Polish your profile and snag the spotlight 🤩
+2026-05-02 15:02:34,594 - email_client - INFO - New email detected: IEEE International Conference on Sustainable and Futuristic Technologies 2026 (ICSFT-2026)
+2026-05-02 15:02:34,935 - email_client - INFO - New email detected: Competition Launch: Hull Tactical Market Prediction
+2026-05-02 15:02:35,268 - email_client - INFO - New email detected: BHTC 2026 - Extended Date
+2026-05-02 15:02:35,656 - email_client - INFO - New email detected: Project Version Pinning + Improved Accessibility (Plus Reminder, Plan Changes Live Tomorrow)
+2026-05-02 15:02:36,066 - email_client - INFO - New email detected: IEEE Xplore Author Alert - Anuradha Annaswamy
+2026-05-02 15:02:36,476 - email_client - INFO - New email detected: Congrats! You’re in.
+2026-05-02 15:02:36,865 - email_client - INFO - New email detected: Get inspired: Coursera Plus for ₹7,999/year ending soon
+2026-05-02 15:02:37,477 - email_client - INFO - New email detected: Jayaragul, 17 freelancers share how they built thriving careers
+2026-05-02 15:02:37,918 - email_client - INFO - New email detected: Build your own Deep Agent – New Academy Course
+2026-05-02 15:02:38,246 - email_client - INFO - New email detected: More ChatGPT, now for ₹399
+2026-05-02 15:02:38,683 - email_client - INFO - New email detected: Drone Swarms Go To War, States Ban AI Mental-Health Treatments,
+ Qwen3-Next Accelerates, Transformers Get Energized
+2026-05-02 15:02:39,106 - email_client - INFO - New email detected: New for you: Artificial Intelligence with Python: Foundations to Projects
+2026-05-02 15:02:39,518 - email_client - INFO - New email detected: Last Call! Coursera Plus for ₹7,999/year
+2026-05-02 15:02:39,915 - email_client - INFO - New email detected: Call for Applications -IEEE WiE- Shri Pralhad P Chhabria Awards 2025
+2026-05-02 15:02:40,226 - email_client - INFO - New email detected: Lead2Next: A Lecture Series on Leadership, Innovation and Ethics (EPISODE 4)
+2026-05-02 15:02:40,594 - email_client - INFO - New email detected: Recommended: What is Data Science?
+2026-05-02 15:02:40,905 - email_client - INFO - New email detected: Competition Launch: MABe Challenge - Social Action Recognition in Mice
+2026-05-02 15:02:41,233 - email_client - INFO - New email detected: [CodePen Spark] Sweet Scrolling and CSS Solutions
+2026-05-02 15:02:41,584 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 15:02:41,987 - email_client - INFO - New email detected: Robotics News
+2026-05-02 15:02:42,326 - email_client - INFO - New email detected: 7th ICECIE'2025 Call for Papers! Pattaya, Thailand (Deadline Extended)
+2026-05-02 15:02:42,656 - email_client - INFO - New email detected: Register for Our 5-Day AI Agents Intensive Course With Google
+2026-05-02 15:02:43,102 - email_client - INFO - New email detected: Add certifications and projects to win more work
+2026-05-02 15:02:43,473 - email_client - INFO - New email detected: IEEE Xplore Author Alert - Anuradha Annaswamy
+2026-05-02 15:02:43,845 - email_client - INFO - New email detected: Gain an edge by exploring these resources
+2026-05-02 15:02:44,211 - email_client - INFO - New email detected: AI Agents Spend Money, Online Betting Automates, ChatGPT Users
+ Shift, Reinforcement Learning Accelerates
+2026-05-02 15:02:44,615 - email_client - INFO - New email detected: Your path to AI leadership starts here
+2026-05-02 15:02:44,954 - email_client - INFO - New email detected: Your special-access series is inside! (2/4)
+2026-05-02 15:02:45,320 - email_client - INFO - New email detected: Call for Papers - IEEE Technically Co-Sponsored 3rd International Conference, AKGEC2026
+2026-05-02 15:02:45,642 - email_client - INFO - New email detected: New for you: GenAI Data and Analytics Academy
+2026-05-02 15:02:45,976 - email_client - INFO - New email detected: Earn a Google professional certificate in Data Analytics 📊
+2026-05-02 15:02:46,331 - email_client - INFO - New email detected: Presentation shared with you: ‘SIH2025-IDEA-Presentation-Format (2)’
+2026-05-02 15:02:46,642 - email_client - INFO - New email detected: Presentation shared with you: ‘SIH2025-IDEA-Presentation-Format (2)’
+2026-05-02 15:02:47,083 - email_client - INFO - New email detected: Launch: NFL Big Data Bowl 2026 - Prediction and Analytics
+2026-05-02 15:02:47,428 - email_client - INFO - New email detected: [CodePen Spark] Typed Arithmetic, Popover Pips, and Squircle Thoughts
+2026-05-02 15:02:47,780 - email_client - INFO - New email detected: Recommended: What is Data Science?
+2026-05-02 15:02:48,102 - email_client - INFO - New email detected: 
+2026-05-02 15:02:48,442 - email_client - INFO - New email detected: IEEE India Council-PGCIL Awards Nomination submission 2025
+2026-05-02 15:02:48,799 - email_client - INFO - New email detected: [September] Middleware in LangChain 1.0 alpha and designing agent
+ runtime
+2026-05-02 15:02:49,154 - email_client - INFO - New email detected: AI Alert
+2026-05-02 15:02:49,565 - email_client - INFO - New email detected: You’re now using Gemini on web
+2026-05-02 15:02:49,969 - email_client - INFO - New email detected: IEEE Spectrum October Issue Now Available
+2026-05-02 15:02:50,371 - email_client - INFO - New email detected: IEEE Xplore Author Alert - Anuradha Annaswamy
+2026-05-02 15:02:50,857 - email_client - INFO - New email detected: Action needed: Your profile is no longer appearing in client searches
+2026-05-02 15:02:51,351 - email_client - INFO - New email detected: Hey JAYARAGUL, welcome to Gemini
+2026-05-02 15:02:51,770 - email_client - INFO - New email detected: [Action Required] Switch to gemini-embedding-001 as soon as possible
+2026-05-02 15:02:52,114 - email_client - INFO - New email detected: Bulk Registration Offer for AISYWLC 2025 - Special Discount
+2026-05-02 15:02:52,617 - email_client - INFO - New email detected: OpenAI’s Trillion-Dollar Bet, Generating Viruses, Modeling Planet Earth, Paying for Training Data
+2026-05-02 15:02:53,066 - email_client - INFO - New email detected: Your future in AI engineering starts here
+2026-05-02 15:02:53,441 - email_client - INFO - New email detected: New Gemini 2.5 Flash and Flash-Lite models just shipped
+2026-05-02 15:02:54,181 - email_client - INFO - New email detected: New for you: Machine Learning with Scikit-learn, PyTorch & Hugging Face
+2026-05-02 15:02:54,571 - email_client - INFO - New email detected: Your special-access series continues! (3/4)
+2026-05-02 15:02:54,944 - email_client - INFO - New email detected: 🌍 Sustainability of Sustainability - Join the SDG 17 Session!
+2026-05-02 15:02:55,280 - email_client - INFO - New email detected: New login to your xAI account
+2026-05-02 15:02:55,642 - email_client - INFO - New email detected: Verify your new Amazon account
+2026-05-02 15:02:56,301 - email_client - INFO - New email detected: Understanding the 4 Main Approaches to LLM Evaluation (From Scratch)
+2026-05-02 15:02:56,895 - email_client - INFO - New email detected: Lecture Series on "Pressing Technological Challenges and Women in Engineering"
+2026-05-02 15:02:58,165 - email_client - INFO - New email detected: 
+2026-05-02 15:02:58,517 - email_client - INFO - New email detected: Recommended: What is Data Science?
+2026-05-02 15:02:58,938 - email_client - INFO - New email detected: Color Temperature, Resizable Slides, and Mathtober Begins
+2026-05-02 15:02:59,340 - email_client - INFO - New email detected: IEEE India Council Awards - Call for Nominations: Last date 10th October 2025
+2026-05-02 15:02:59,837 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 15:03:00,717 - email_client - INFO - New email detected: Jayaragul, Your IEEE Day Special Edition Member Benefits Bulletin
+ is Here!
+2026-05-02 15:03:01,660 - email_client - INFO - New email detected: Robotics News
+2026-05-02 15:03:02,312 - email_client - INFO - New email detected: https://github.com/aishwaryanr/awesome-generative-ai-guide and
+ https://github.com/microsoft/ai-agents-for-beginners scrap this 2 sites, i
+ need to generate an linkdin post that must have , thes are are the things i
+ learnt for agents , explain what are the frame woks availabe like smol agents
+ , crew ai , lang chan like opensource resources i am working on in agents
+ https://medium.com/@vinitgela/the-rise-of-ai-agents-91f93379c0c8 ,
+ https://medium.com/@theyashwanthsai/i-have-built-around-300-agents-worked-at-5-startups-heres-what-i-learnt-about-ai-agent-e911ffa62682
+ , use this blogs and add insites from the blogs so other will know i have
+ written on my own based on this and ,,, explain what are important topics to
+ know in agents what beginer wont know and some experice about agents at lsat
+ and also some projects that can be automated bu agents and free learning
+ resources opensource .... I've organized them into categories for clarity,
+ prioritizing hands-on, open-source-focused l...
+2026-05-02 15:03:02,645 - email_client - INFO - New email detected: Bulk Registration Offer for AISYWLC 2025 - Special Discount
+2026-05-02 15:03:03,046 - email_client - INFO - New email detected: ICEdge 2025 Early Bird Registration(Hurry Now)|Research Forum|Student Travel Grant Award
+2026-05-02 15:03:03,525 - email_client - INFO - New email detected: October's Cybersecurity & Sustainability Spotlights with Stanford Online
+2026-05-02 15:03:04,645 - email_client - INFO - New email detected: The stage is set for TCS CodeVita Season 13 Round 1 Qualifiers for Zone 1
+ starts soon.
+2026-05-02 15:03:05,044 - email_client - INFO - New email detected: Build Your Own AI Agent - Join the 5-Day AI Agents Intensive Course
+ With Google 
+2026-05-02 15:03:05,571 - email_client - INFO - New email detected: IEEE Xplore Author Alert - Anuradha Annaswamy
+2026-05-02 15:03:08,427 - email_client - INFO - New email detected: Important Resources for TCS CodeVita Season 13
+2026-05-02 15:03:09,109 - email_client - INFO - New email detected: IEEE Students Newsletter: Don’t Miss the IEEEXtreme 19.0 MasterClass
+2026-05-02 15:03:10,483 - email_client - INFO - New email detected: 💪 Unleash your SQL superpowers with Microsoft
+2026-05-02 15:03:10,846 - email_client - INFO - New email detected: AISYWLC CULTURAL NIGHT PARTICIPATION
+2026-05-02 15:03:11,360 - email_client - INFO - New email detected: Claude Levels Up, Qwen3 Proliferates, Big AI Diversifies Product
+ Lines, LoRA Adapters on Tap
+2026-05-02 15:03:11,757 - email_client - INFO - New email detected: IEEE India Council Awards - Call for Nominations: Last date extended to 25th October 2025
+2026-05-02 15:03:12,245 - email_client - INFO - New email detected: IEEE India Council-PGCIL Awards Nomination submission 2025 - Deadline Extended
+2026-05-02 15:03:12,671 - email_client - INFO - New email detected: New for you: AI for Executives
+2026-05-02 15:03:13,123 - email_client - INFO - New email detected: Final issue: special-access series (4/4)
+2026-05-02 15:03:13,470 - email_client - INFO - New email detected: ⏳ 24 Hours Left! Register Now for IEEEXtreme — IEEE’s Biggest Coding Showdown
+2026-05-02 15:03:13,823 - email_client - INFO - New email detected: Recommended: What is Data Science?
+2026-05-02 15:03:14,187 - email_client - INFO - New email detected: Sad 404s, Juicy WebGL, and a Halftone Reveal
+2026-05-02 15:03:14,531 - email_client - INFO - New email detected: Call for Papers | ICIITCEE- 2026
+2026-05-02 15:03:14,895 - email_client - INFO - New email detected: AI Dev 25 x NYC: More speakers, bigger venue, one month to go!
+2026-05-02 15:03:15,250 - email_client - INFO - New email detected: Deadline Extended: Register for IEEEXtreme 19.0 by 21 October
+2026-05-02 15:03:15,602 - email_client - INFO - New email detected: 🎊 Diwali Special: New career skills for ₹7,999/year
+2026-05-02 15:03:15,976 - email_client - INFO - New email detected: AI Alert
+2026-05-02 15:03:16,309 - email_client - INFO - New email detected: Update on 2025 IEEE Madras Section Election
+2026-05-02 15:03:16,760 - email_client - INFO - New email detected: [CodePen Spark] Big if()s and Custom Functions
+2026-05-02 15:03:17,185 - email_client - INFO - New email detected: Jill I. Gostin is 2026 IEEE President-Elect
+2026-05-02 15:03:17,649 - email_client - INFO - New email detected: Jayaragul, here's how to land your first jobs faster
+2026-05-02 15:03:18,035 - email_client - INFO - New email detected: Learn to turn complex data into action with Google
+2026-05-02 15:03:18,380 - email_client - INFO - New email detected: Competition Launch: CAFA 6 Protein Function Prediction
+2026-05-02 15:03:19,046 - email_client - INFO - New email detected: DeepSeek Cuts Inference Costs, OpenAI Tightens Ties with AMD,
+ Thinking Machines Simplifies Fine-Tuning, Robots Improve Spatial Awareness
+2026-05-02 15:03:19,373 - email_client - INFO - New email detected: Lead2Next Lecture Series (Episode 5)
+2026-05-02 15:03:19,734 - email_client - INFO - New email detected: New for you: Python Developer: From Basics to Case Studies
+2026-05-02 15:03:20,078 - email_client - INFO - New email detected: Competition Wrap-Up: Stanford RNA 3D Folding 
+2026-05-02 15:03:20,427 - email_client - INFO - New email detected: Ask anything – really
+2026-05-02 15:03:20,795 - email_client - INFO - New email detected: Explore a different path to a degree with MOOCs on Coursera
+2026-05-02 15:03:21,210 - email_client - INFO - New email detected: Just shipped: New API key page, playground revamp, and more!
+2026-05-02 15:03:21,599 - email_client - INFO - New email detected: [CodePen Spark] Three.js Depths and Forum Answers
+2026-05-02 15:03:21,957 - email_client - INFO - New email detected: Final Hours to Register for IEEEXtreme 19.0 — Deadline: 21 October
+2026-05-02 15:03:22,375 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 15:03:22,728 - email_client - INFO - New email detected: Robotics News
+2026-05-02 15:03:23,059 - email_client - INFO - New email detected: Security alert
+2026-05-02 15:03:23,427 - email_client - INFO - New email detected: Recovery email verified for your Google Account
+2026-05-02 15:03:23,795 - email_client - INFO - New email detected: Your Google Account was recovered successfully
+2026-05-02 15:03:24,127 - email_client - INFO - New email detected: Security alert
+2026-05-02 15:03:24,455 - email_client - INFO - New email detected: Security alert
+2026-05-02 15:03:24,994 - email_client - INFO - New email detected: Share Request for research pappers
+2026-05-02 15:03:25,480 - email_client - INFO - New email detected: LangChain raises $125M to build the platform for agent engineering
+2026-05-02 15:03:26,052 - email_client - INFO - New email detected: New login to your xAI account
+2026-05-02 15:03:26,480 - email_client - INFO - New email detected: New login to your xAI account
+2026-05-02 15:03:26,937 - email_client - INFO - New email detected: IEEE STEM Summit begins tomorrow
+2026-05-02 15:03:27,285 - email_client - INFO - New email detected: Competition Launch: PhysioNet - Digitization of ECG Images
+2026-05-02 15:03:27,696 - email_client - INFO - New email detected: Ticket9 | Event Ticket is Confirmed! 🎉
+2026-05-02 15:03:28,027 - email_client - INFO - New email detected: Payment successful for Ticket 9
+2026-05-02 15:03:28,559 - email_client - INFO - New email detected: Registration Confirmed for IEEE STEM Summit 2025, on October 23rd
+ 2025 8:00 AM EDT
+2026-05-02 15:03:29,074 - email_client - INFO - New email detected: 🤖 Top AI courses for data pros — Google, IBM & more
+2026-05-02 15:03:29,501 - email_client - INFO - New email detected: Ling-1T Leads Non-Reasoning Performance, MCP Poses Security Risks,
+ California Regulates AI, Auto-Tune for Agentic Prompts
+2026-05-02 15:03:29,844 - email_client - INFO - New email detected: Competition Launch: Recod.ai/LUC - Scientific Image Forgery Detection
+2026-05-02 15:03:30,191 - email_client - INFO - New email detected: 🌟Ends today! Coursera Plus for ₹7,999/year 
+2026-05-02 15:03:30,681 - email_client - INFO - New email detected: Day Two of the IEEE STEM Summit begins in 1 hour
+2026-05-02 15:03:31,017 - email_client - INFO - New email detected: Call for Papers: 2026 IEEE 4th International Conference on PARC
+2026-05-02 15:03:31,356 - email_client - INFO - New email detected: Call for Papers | IEEE Sponsored AKGEC2026 | Submission Date Extended to 15 Nov 2025
+2026-05-02 15:03:31,758 - email_client - INFO - New email detected: IC WIE lecture Series- Towards Net-Zero: Transforming the Global Energy Landscape"
+2026-05-02 15:03:32,160 - email_client - INFO - New email detected: Thank you for participating in STEM Summit 2025
+2026-05-02 15:03:32,497 - email_client - INFO - New email detected: IEEE ICEdge Conference, Dec 18-20 | Early-Bird Registration Extended to Oct 29|HURRY Now!
+2026-05-02 15:03:32,903 - email_client - INFO - New email detected: Ready for what’s next in your career? We are.
+2026-05-02 15:03:33,239 - email_client - INFO - New email detected: IEEE Future Networks World Forum 2025 (FNWF 2025)
+2026-05-02 15:03:33,675 - email_client - INFO - New email detected: Recommended: What is Data Science?
+2026-05-02 15:03:34,053 - email_client - INFO - New email detected: 851751 is your Substack verification code
+2026-05-02 15:03:34,404 - email_client - INFO - New email detected: Cool Curves, HTML Details, and a Gel Slider
+2026-05-02 15:03:34,787 - email_client - INFO - New email detected: Introducing vibe coding in Google AI Studio
+2026-05-02 15:03:35,122 - email_client - INFO - New email detected: Failed production deployment on team 'jayaragul N's projects'
+2026-05-02 15:03:35,451 - email_client - INFO - New email detected: Failed production deployment on team 'jayaragul N's projects'
+2026-05-02 15:03:35,778 - email_client - INFO - New email detected: Failed production deployment on team 'jayaragul N's projects'
+2026-05-02 15:03:36,110 - email_client - INFO - New email detected: Failed preview deployment on team 'jayaragul N's projects'
+2026-05-02 15:03:36,444 - email_client - INFO - New email detected: Failed production deployment on team 'jayaragul N's projects'
+2026-05-02 15:03:36,846 - email_client - INFO - New email detected: Re:
+2026-05-02 15:03:37,186 - email_client - INFO - New email detected: New sign-in detected on your Vercel account
+2026-05-02 15:03:37,689 - email_client - INFO - New email detected: Still time to Nominate! 2025 Friend of MGA Awards
+2026-05-02 15:03:38,019 - email_client - INFO - New email detected: Re:
+2026-05-02 15:03:38,424 - email_client - INFO - New email detected: Competition Launch: CSIRO - Image2Biomass Prediction
+2026-05-02 15:03:38,760 - email_client - INFO - New email detected: Still time to Nominate! 2025 Friend of MGA Awards
+2026-05-02 15:03:39,114 - email_client - INFO - New email detected: [CodePen Spark] Dithering, Distortion, and Glitches
+2026-05-02 15:03:39,459 - email_client - INFO - New email detected: Security alert
+2026-05-02 15:03:39,816 - email_client - INFO - New email detected: New! Google People Management Essentials
+2026-05-02 15:03:40,247 - email_client - INFO - New email detected: Monsters of AI: AI Psychosis, Lethal Drones, Decaying Data,
+ Speculative Bubbles
+2026-05-02 15:03:40,652 - email_client - INFO - New email detected: IEEE India Council Achieves Record Membership Milestone - Thank You!
+2026-05-02 15:03:41,002 - email_client - INFO - New email detected: New for you: Introduction to PartyRock
+2026-05-02 15:03:41,363 - email_client - INFO - New email detected: [October] LangChain & LangGraph 1.0s, Insights Agent, a new no code agent builder, and more 
+2026-05-02 15:03:41,693 - email_client - INFO - New email detected: srimathi s, Here’s your entry ticket for Open Source India
+2026-05-02 15:03:42,051 - email_client - INFO - New email detected: SCI2025 - Exclusive Invitation: Strategic Partnership at Supercomputing India 2025
+2026-05-02 15:03:42,481 - email_client - INFO - New email detected: Recommended: Neural Networks and Deep Learning
+2026-05-02 15:03:42,819 - email_client - INFO - New email detected: Security alert
+2026-05-02 15:03:43,249 - email_client - INFO - New email detected: Microsoft account password change
+2026-05-02 15:03:43,592 - email_client - INFO - New email detected: GitHub Copilot: What’s in your free plan 🤖
+2026-05-02 15:03:43,990 - email_client - INFO - New email detected: IEEE Spectrum November Issue Now Available
+2026-05-02 15:03:44,369 - email_client - INFO - New email detected: [CodePen Spark] Custom Properties, Card Marquees, and Cool Carets
+2026-05-02 15:03:44,740 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 15:03:45,127 - email_client - INFO - New email detected: Robotics News
+2026-05-02 15:03:45,471 - email_client - INFO - New email detected: Call for Papers - IEEE PARC 2026 at GLA University, Mathura (Feb 20-21, 2026)
+2026-05-02 15:03:45,807 - email_client - INFO - New email detected: IEEE Celebrates 500,000 Members Worldwide
+2026-05-02 15:03:46,495 - email_client - INFO - New email detected: Beyond Standard LLMs
+2026-05-02 15:03:46,832 - email_client - INFO - New email detected: IEEE SoutheastCon 2026 - Call for Papers
+2026-05-02 15:03:47,156 - email_client - INFO - New email detected: srimathi s, Here’s your entry ticket for Open Source India
+2026-05-02 15:03:47,572 - email_client - INFO - New email detected: OpenAI Reorgs For Profit, MiniMax-M2 Leads Open Coding, Universal
+ Music Group Embraces AI, LLMs Go Private
+2026-05-02 15:03:47,912 - email_client - INFO - New email detected: Make Your Move This Winter Quarter
+2026-05-02 15:03:48,293 - email_client - INFO - New email detected: 🎁 Join for ₹7,999 and open up Coursera Plus
+2026-05-02 15:03:48,728 - email_client - INFO - New email detected: New in Gemini API: Google Maps, File Search, Structured Outputs
+2026-05-02 15:03:49,147 - email_client - INFO - New email detected: New for you: AI Literacy: Responsible, Trustworthy, Effective
+2026-05-02 15:03:49,477 - email_client - INFO - New email detected: Thank you for making DevFest 2025 unforgettable! (Your Badge +
+ Photos are here! )
+2026-05-02 15:03:49,931 - email_client - INFO - New email detected: Call for E-STEM Launchpad Video Competition
+2026-05-02 15:03:50,277 - email_client - INFO - New email detected: IEEE R10 Adhoc Committee on Industry Engagement in India and IEEE Madras Section
+2026-05-02 15:03:50,632 - email_client - INFO - New email detected: Recommended: Deep Learning
+2026-05-02 15:03:51,004 - email_client - INFO - New email detected: Join Me in Building The Future of What’s Next at IEEE
+2026-05-02 15:03:51,360 - email_client - INFO - New email detected: Day 1 Livestream Starting Soon
+2026-05-02 15:03:51,697 - email_client - INFO - New email detected: 🎓 Neo4j GraphAcademy: Welcome to GenAI Workshop - TypeScript on GraphAcademy!
+2026-05-02 15:03:52,044 - email_client - INFO - New email detected: Welcome to Ona, your mission control for software engineering agents
+2026-05-02 15:03:52,409 - email_client - INFO - New email detected: [GitHub] A third-party OAuth application has been added to your
+ account
+2026-05-02 15:03:52,786 - email_client - INFO - New email detected: [Day 2 Assignments] 5-Day AI Agents Intensive
+2026-05-02 15:03:53,155 - email_client - INFO - New email detected: [CodePen Spark] Flipping Cards, Funky Fonts, and Frosty Edges
+2026-05-02 15:03:53,509 - email_client - INFO - New email detected: Spreadsheet shared with you: ‘ProjectExpo’
+2026-05-02 15:03:53,852 - email_client - INFO - New email detected: Day 2 Livestream Starting Soon
+2026-05-02 15:03:54,182 - email_client - INFO - New email detected: Call for Papers - IEEE RECCAP 2026
+2026-05-02 15:03:54,520 - email_client - INFO - New email detected: [Day 3 Assignments] 5-Day AI Agents Intensive
+2026-05-02 15:03:54,854 - email_client - INFO - New email detected: 🔈Want to learn Generative AI from world-class Microsoft instructors? 
+2026-05-02 15:03:55,197 - email_client - INFO - New email detected: Day 3 Livestream Starting Soon
+2026-05-02 15:03:55,526 - email_client - INFO - New email detected: Your AI team is ready to ship code
+2026-05-02 15:03:55,857 - email_client - INFO - New email detected: [Day 4 Assignments] 5-Day AI Agents Intensive
+2026-05-02 15:03:56,207 - email_client - INFO - New email detected: Hackathon Launch: Google Tunix Hack - Train a Model to Show Its Work
+2026-05-02 15:03:56,615 - email_client - INFO - New email detected: Now ₹7,999: See what’s new with Coursera Plus
+2026-05-02 15:03:57,023 - email_client - INFO - New email detected: Last Date Approaching - Call for IEEE WIE - HFRC Pune - Shri P.P. Chhabria Awards 2025
+2026-05-02 15:03:57,397 - email_client - INFO - New email detected: Jayaragul, here's how to make your profile impossible to miss
+2026-05-02 15:03:57,738 - email_client - INFO - New email detected: Day 4 Livestream Starting Soon!
+2026-05-02 15:03:58,087 - email_client - INFO - New email detected: Test and improve your agent – new LangChain Academy course
+2026-05-02 15:03:58,465 - email_client - INFO - New email detected: New to Canva? Start here 👉
+2026-05-02 15:03:58,891 - email_client - INFO - New email detected: Safer (and Sexier) Chatbots, Better Images Through Reasoning, The Dawn of Industrial AI, Forecasting Time Series 
+2026-05-02 15:03:59,226 - email_client - INFO - New email detected: [Day 5 Assignments] 5-Day AI Agents Intensive
+2026-05-02 15:03:59,559 - email_client - INFO - New email detected: How To … Series | Episode 6 – “How to be a CTO?” by IEEE IC EAC and SDA Committee
+2026-05-02 15:03:59,966 - email_client - INFO - New email detected: Call for Papers for RECCAP 2026, Kerala, India, 22-24 May 2026
+2026-05-02 15:04:00,308 - email_client - INFO - New email detected: Final Livestream Reminder Email!
+2026-05-02 15:04:00,639 - email_client - INFO - New email detected: [Correction] Updated Link to All Course Livestreams
+2026-05-02 15:04:01,048 - email_client - INFO - New email detected: Banish "works on my machine” forever
+2026-05-02 15:04:01,981 - email_client - INFO - New email detected: Copy of 2025
+2026-05-02 15:04:02,484 - email_client - INFO - New email detected: Why now is the moment to learn AI
+2026-05-02 15:04:02,825 - email_client - INFO - New email detected: Finally, AI with bank-grade security your CISO will love
+2026-05-02 15:04:03,184 - email_client - INFO - New email detected: Recommended: Deep Learning
+2026-05-02 15:04:03,524 - email_client - INFO - New email detected: IEEE Spectrum November Issue Now Available
+2026-05-02 15:04:03,943 - email_client - INFO - New email detected: corner-shape, Custom Selects, and Clever Cursors
+2026-05-02 15:04:04,279 - email_client - INFO - New email detected: Competition Launch: Santa 2025 - Christmas Tree Packing Challenge
+2026-05-02 15:04:04,668 - email_client - INFO - New email detected: Webinar: Easier graph data modeling & reliable AI?
+2026-05-02 15:04:05,075 - email_client - INFO - New email detected: Was your Canva wish granted? 🪄
+2026-05-02 15:04:05,449 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 15:04:05,803 - email_client - INFO - New email detected: Robotics News
+2026-05-02 15:04:06,138 - email_client - INFO - New email detected: Call for ideas for MOVE-A-THON by IEEE MOVE India
+2026-05-02 15:04:06,498 - email_client - INFO - New email detected: Annual reminder about YouTube’s Terms of Service, Community Guidelines and Privacy Policy
+
+2026-05-02 15:04:06,852 - email_client - INFO - New email detected: India, first place is calling 🏆
+2026-05-02 15:04:07,286 - email_client - INFO - New email detected: Gemini 3 is here!
+2026-05-02 15:04:07,682 - email_client - INFO - New email detected: [Call for Nominations] Amarnath Raja Humanitarian Technology Award 2025
+2026-05-02 15:04:08,051 - email_client - INFO - New email detected: [CodePen Spark] All Eyes on the Front-End
+2026-05-02 15:04:08,415 - email_client - INFO - New email detected: Webinar: How to build a reliable AI agent
+2026-05-02 15:04:08,769 - email_client - INFO - New email detected: Resize your post for all platforms
+2026-05-02 15:04:09,188 - email_client - INFO - New email detected: Now ₹7,999: Top Google programs and more
+2026-05-02 15:04:09,571 - email_client - INFO - New email detected: Two new DeepLearning.AI programs available on Coursera
+2026-05-02 15:04:09,925 - email_client - INFO - New email detected: 🔈Want to learn Generative AI from world-class Microsoft instructors? 
+2026-05-02 15:04:10,468 - email_client - INFO - New email detected: Self-Driving On U.S. Freeways, Open LLM Tops Agentic Leaderboard,
+ Anthropic Sparks Controversy, Efficient Agentic Search
+2026-05-02 15:04:10,840 - email_client - INFO - New email detected: AI Mathematical Olympiad - Progress Prize 3
+2026-05-02 15:04:11,243 - email_client - INFO - New email detected: 3-minute survey: Guide our 2026 Priorities
+2026-05-02 15:04:11,630 - email_client - INFO - New email detected: Invitation to join the IEEE Madras Energy Group
+2026-05-02 15:04:11,954 - email_client - INFO - New email detected: Invitation to join the IEEE Chennai AWS Cloud Computing Group
+2026-05-02 15:04:12,353 - email_client - INFO - New email detected: Hey, we have a question for you 🤔
+2026-05-02 15:04:12,919 - email_client - INFO - New email detected: Recommended: Deep Learning
+2026-05-02 15:04:13,275 - email_client - INFO - New email detected: 3D Images, New CSS Functions, and CSS Chess
+2026-05-02 15:04:13,607 - email_client - INFO - New email detected: Security alert
+2026-05-02 15:04:13,979 - email_client - INFO - New email detected: Join the Dreamflow Buildathon 2025!
+2026-05-02 15:04:14,323 - email_client - INFO - New email detected: You’re in! Welcome to Cliqtrix 🎉
+2026-05-02 15:04:14,917 - email_client - INFO - New email detected: Zerahlab invites you to join Zoho Cliq
+2026-05-02 15:04:15,242 - email_client - INFO - New email detected: Call for Paper | AI-SIIS 2026 | KL University – Aziz Nagar Campus, Hyderabad, India.
+2026-05-02 15:04:15,580 - email_client - INFO - New email detected: Recommended templates based on your search
+2026-05-02 15:04:15,980 - email_client - INFO - New email detected: Stop GenAI hallucinations in their tracks
+2026-05-02 15:04:16,390 - email_client - INFO - New email detected: Black Friday offer: ₹7,999 for Coursera Plus
+2026-05-02 15:04:16,976 - email_client - INFO - New email detected: Still open: AI For Business from University of Pennsylvania
+2026-05-02 15:04:17,581 - email_client - INFO - New email detected: You're a force for good
+2026-05-02 15:04:17,945 - email_client - INFO - New email detected: New login to your xAI account
+2026-05-02 15:04:18,373 - email_client - INFO - New email detected: Ready: Deep Learning    
+2026-05-02 15:04:18,730 - email_client - INFO - New email detected: 📣 Last day for ₹7,999. Lock in big savings
+2026-05-02 15:04:19,076 - email_client - INFO - New email detected: IEEE Spectrum December Issue Now Available
+2026-05-02 15:04:19,424 - email_client - INFO - New email detected: CSS Swipe UI, Triangle Tricks, and WebGPU Sparkles
+2026-05-02 15:04:19,874 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 15:04:20,299 - email_client - INFO - New email detected: Robotics News
+2026-05-02 15:04:20,640 - email_client - INFO - New email detected: What's New in FlutterFlow - Performance Boost
+2026-05-02 15:04:20,997 - email_client - INFO - New email detected: [November] Agent Builder beta, Deep Agents, and see you at re:Invent! 
+2026-05-02 15:04:21,350 - email_client - INFO - New email detected: 📌 Mark Your Calendar: Google DeepMind – Build the Future with Gemini 3 Pro Hackathon
+2026-05-02 15:04:21,759 - email_client - INFO - New email detected: Real data, real code: GraphRAG demo
+2026-05-02 15:04:22,145 - email_client - INFO - New email detected: Turn your designs into thoughtful holiday gifts 🎁
+2026-05-02 15:04:22,905 - email_client - INFO - New email detected: A Technical Tour of the DeepSeek Models from V3 to V3.2
+2026-05-02 15:04:23,240 - email_client - INFO - New email detected: 5-Day AI Agents Intensive Course With Google - Now as a Learn Guide!
+2026-05-02 15:04:23,590 - email_client - INFO - New email detected:   Your free trial awaits – learn digital marketing from Google
+2026-05-02 15:04:23,940 - email_client - INFO - New email detected: Webinar: Build graphs with unstructured data
+2026-05-02 15:04:24,286 - email_client - INFO - New email detected: Security alert
+2026-05-02 15:04:24,628 - email_client - INFO - New email detected: Important Security Update for Next.js 15 & 16
+2026-05-02 15:04:24,963 - email_client - INFO - New email detected: VLSID 2026 — Register Now for India’s Premier Semiconductor & Embedded Systems Conference
+2026-05-02 15:04:25,301 - email_client - INFO - New email detected: IEEE WIE – Shri P.P. Chhabria Awards 2025 -Deadline Extended: Apply by 10 December 2025
+2026-05-02 15:04:25,746 - email_client - INFO - New email detected: Learn AI agent essentials with Microsoft Azure
+2026-05-02 15:04:26,442 - email_client - INFO - New email detected: Meta’s Open 3D Pipeline, World Labs’ Virtual Spaces, Baidu’s Multimodal Models, Coordinating Robot Teams
+2026-05-02 15:04:26,943 - email_client - INFO - New email detected: Welcome to Mobbin!
+2026-05-02 15:04:27,358 - email_client - INFO - New email detected: Spreadsheet shared with you: ‘Vocubulary’
+2026-05-02 15:04:27,698 - email_client - INFO - New email detected: Your Exclusive Mobbin PRO Access for Dreamflow Buildathon 2025
+2026-05-02 15:04:28,132 - email_client - INFO - New email detected: Limited-Time: Redeem Your ElevenLabs Giveaway for dreamflow
+ BUILDATHON 2025
+2026-05-02 15:04:28,541 - email_client - INFO - New email detected: Hackathon Launch: Google DeepMind - Vibe Code with Gemini 3 Pro in AI Studio
+2026-05-02 15:04:28,893 - email_client - INFO - New email detected: Turn your idea into a working app
+2026-05-02 15:04:29,228 - email_client - INFO - New email detected: Tip #1: Benchmark hundreds of screens in seconds
+2026-05-02 15:04:29,582 - email_client - INFO - New email detected: Ready: Deep Learning    
+2026-05-02 15:04:29,908 - email_client - INFO - New email detected: Update to our User Agreement and Privacy Policy
+2026-05-02 15:04:30,253 - email_client - INFO - New email detected: Dreamflow Tips & Tricks
+2026-05-02 15:04:30,583 - email_client - INFO - New email detected: IEEE India Council Awards 2025 - Announcement of Awardees
+2026-05-02 15:04:30,959 - email_client - INFO - New email detected: IEEE WIE – Shri P.P. Chhabria Awards 2025 -Deadline Extended: Apply by 10 December 2025
+2026-05-02 15:04:31,364 - email_client - INFO - New email detected: [CodePen Spark] CSS Scrollytelling, Ordered Dithering, and SVG Pixelation
+2026-05-02 15:04:31,802 - email_client - INFO - New email detected: Monday Mobile Drop
+2026-05-02 15:04:32,325 - email_client - INFO - New email detected: Discover Mobbin's top 3 apps
+2026-05-02 15:04:33,347 - email_client - INFO - New email detected: Discover all the features of your Proton account
+2026-05-02 15:04:34,136 - email_client - INFO - New email detected: Welcome to Proton VPN
+2026-05-02 15:04:34,491 - email_client - INFO - New email detected: Annual reminder about Google Play terms and policies
+2026-05-02 15:04:34,845 - email_client - INFO - New email detected: Comet is now available to everyone
+2026-05-02 15:04:35,210 - email_client - INFO - New email detected: Unlock endless inspiration with Mobbin Pro
+2026-05-02 15:04:35,681 - email_client - INFO - New email detected: Product Updates: ✨ Edge Functions, Secrets Management & 2X Power
+2026-05-02 15:04:36,035 - email_client - INFO - New email detected: [Call for Papers] IEEE CONECCT 2026 | June 2-5, 2026 | Bangalore
+2026-05-02 15:04:36,366 - email_client - INFO - New email detected: Invitation to Panel Discussion:GATE Aspirants–Challenges, Opportunities & Success Stories
+2026-05-02 15:04:36,886 - email_client - INFO - New email detected: Wednesday Web Drop
+2026-05-02 15:04:37,346 - email_client - INFO - New email detected: Help Shape the Future of Kaggle - Share Your Feedback
+2026-05-02 15:04:37,809 - email_client - INFO - New email detected: [CodePen Spark] Popover Party!
+2026-05-02 15:04:38,223 - email_client - INFO - New email detected:   Your free trial awaits – learn digital marketing from Google
+2026-05-02 15:04:38,706 - email_client - INFO - New email detected: Discover why designers love Mobbin
+2026-05-02 15:04:39,061 - email_client - INFO - New email detected: Holiday season is just around the corner 👀
+2026-05-02 15:04:39,422 - email_client - INFO - New email detected: Welcome to your Google Developer Profile!
+2026-05-02 15:04:39,746 - email_client - INFO - New email detected: We know you are interested in this | Complete your registration
+2026-05-02 15:04:40,154 - email_client - INFO - New email detected: Solve real business problems as a Generative AI Leader
+2026-05-02 15:04:40,579 - email_client - INFO - New email detected: Jayaragul, here are the top-paying freelance jobs of 2026
+2026-05-02 15:04:41,158 - email_client - INFO - New email detected: Claude Opus 4.5 Saves Tokens, White House Boosts AI-Powered
+ Science, Amazon Exposes Nova 2 Pro Checkpoints, Small Models Solve Hard
+ Puzzles
+2026-05-02 15:04:41,528 - email_client - INFO - New email detected: Gemini Deep Research agent now available in Gemini API
+2026-05-02 15:04:41,869 - email_client - INFO - New email detected: Secure Your Spot: Your AI for Bharat Registration is Incomplete
+2026-05-02 15:04:42,302 - email_client - INFO - New email detected: Security Update: Two additional React Server Components
+ vulnerabilities
+2026-05-02 15:04:42,827 - email_client - INFO - New email detected: Your Comet assistant is waiting
+2026-05-02 15:04:43,267 - email_client - INFO - New email detected: Hey, we have a question for you 🤔
+2026-05-02 15:04:43,645 - email_client - INFO - New email detected: Want to earn a degree without the hurdles of applying?
+2026-05-02 15:04:44,033 - email_client - INFO - New email detected: IEEE India Council Student Activity Committee presents Fireside Chat
+2026-05-02 15:04:44,360 - email_client - INFO - New email detected: Reminder: Call for Paper | 6th IEEE BHTC 2026 | March 27 - 29, 2026 | Bengaluru, INDIA
+2026-05-02 15:04:44,706 - email_client - INFO - New email detected: Monday Mobile Drop
+2026-05-02 15:04:45,070 - email_client - INFO - New email detected: Ready: Deep Learning    
+2026-05-02 15:04:45,469 - email_client - INFO - New email detected: IEEE India Council Webinar on "AI and Professional Communication"
+2026-05-02 15:04:45,799 - email_client - INFO - New email detected: Reminder: VLSID 2026 — Register Now for India’s Premier Semiconductor & Embedded Systems Conference
+2026-05-02 15:04:46,133 - email_client - INFO - New email detected: IEEE India Council Webinar on "AI and Professional Communication"
+2026-05-02 15:04:46,536 - email_client - INFO - New email detected: Reminder: IEEE Spectrum December Issue Now Available
+2026-05-02 15:04:46,879 - email_client - INFO - New email detected: Image Splitting, corner-shape Tags, and a View Transitions Debug
+2026-05-02 15:04:47,283 - email_client - INFO - New email detected: 2027 IEEE President-Elect Petitioners
+2026-05-02 15:04:47,860 - email_client - INFO - New email detected: Don't Miss Out on the IEEE Technical Activities Spotlight Digest Q4
+ 2025
+2026-05-02 15:04:48,195 - email_client - INFO - New email detected: Struggling with GenAI accuracy? Here’s help.
+2026-05-02 15:04:48,611 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 15:04:49,044 - email_client - INFO - New email detected: Unlock Your Free dreamflow Hobby Plan Upgrade (Limited Slots)
+2026-05-02 15:04:49,405 - email_client - INFO - New email detected: Robotics News
+2026-05-02 15:04:49,791 - email_client - INFO - New email detected: Join us for an inspiring session on 𝐒𝐃𝐆 𝟕: 𝐄𝐧𝐞𝐫𝐠𝐲 𝐓𝐫𝐚𝐧𝐬𝐢𝐭𝐢𝐨𝐧 𝐟𝐨𝐫 𝐒𝐮𝐬𝐭𝐚𝐢
+2026-05-02 15:04:50,178 - email_client - INFO - New email detected: IEEE SA - CDAC Joint Workshop on Agro-Techture
+2026-05-02 15:04:50,540 - email_client - INFO - New email detected: Your Registration Is Successful For Super Gyan Summit
+2026-05-02 15:04:50,873 - email_client - INFO - New email detected: Competition Launch: Deep Past Challenge - Translate Akkadian to
+ English 
+2026-05-02 15:04:51,281 - email_client - INFO - New email detected: Reminder: IEEE SA - CDAC Joint Workshop on Agro-Techture
+2026-05-02 15:04:51,793 - email_client - INFO - New email detected: AI Alert
+2026-05-02 15:04:52,151 - email_client - INFO - New email detected: Unlock Your Free dreamflow Hobby Plan Upgrade (Limited Slots)
+2026-05-02 15:04:52,531 - email_client - INFO - New email detected: Wednesday Web Drop
+2026-05-02 15:04:52,870 - email_client - INFO - New email detected: Start your learning streak ⚡
+2026-05-02 15:04:53,222 - email_client - INFO - New email detected: Don’t miss Buildathon submission — $30K USD up for grabs
+2026-05-02 15:04:53,587 - email_client - INFO - New email detected: [CodePen Spark] A Great Year on the Front-End
+2026-05-02 15:04:53,933 - email_client - INFO - New email detected: [Action Required]: Renew your membership by the end of the month
+2026-05-02 15:04:54,281 - email_client - INFO - New email detected: JAYARAGUL, Join Your First Contest and Win 200 LeetCoins!
+2026-05-02 15:04:54,639 - email_client - INFO - New email detected: Submit you APP before deadline and grab your share from USD 30K
+2026-05-02 15:04:55,000 - email_client - INFO - New email detected: Try Gemini 3 Flash: Frontier-level intelligence with faster results
+2026-05-02 15:04:55,322 - email_client - INFO - New email detected: Security alert
+2026-05-02 15:04:55,764 - email_client - INFO - New email detected: Thank you for Making the 5-Day AI Agents Intensive a Success!
+2026-05-02 15:04:56,111 - email_client - INFO - New email detected: Introduction to LangChain – new LangChain Academy course
+2026-05-02 15:04:56,582 - email_client - INFO - New email detected: OpenAI’s Answer to Gemini 3, Runway’s Interactive Worlds, Disney’s Alliance With OpenAI, Adapting LLMs for Low-Data Domains
+2026-05-02 15:04:56,966 - email_client - INFO - New email detected: LeetCode Weekly Digest
+2026-05-02 15:04:57,406 - email_client - INFO - New email detected: Jayaragul, what made your 2025 special?
+2026-05-02 15:04:57,765 - email_client - INFO - New email detected: Get Data Science course help from our community
+2026-05-02 15:04:58,543 - email_client - INFO - New email detected: Create amazing, high-quality videos
+2026-05-02 15:04:58,868 - email_client - INFO - New email detected: How To … Series | Episode 7 – “How to be a World-Class Researcher?”
+2026-05-02 15:04:59,240 - email_client - INFO - New email detected: Still open: AI in Healthcare Capstone from Stanford University
+2026-05-02 15:04:59,584 - email_client - INFO - New email detected: Google Cloud Platform & APIs: Update your tax info
+2026-05-02 15:04:59,915 - email_client - INFO - New email detected: Get started with Google Antigravity
+2026-05-02 15:05:00,260 - email_client - INFO - New email detected: Welcome to Streamlit Community Cloud!  🚀
+2026-05-02 15:05:00,594 - email_client - INFO - New email detected: Try Comet and work 10x faster
+2026-05-02 15:05:00,957 - email_client - INFO - New email detected: One Step Away: Complete Your Registration for AI for Bharat
+2026-05-02 15:05:01,366 - email_client - INFO - New email detected: Make progress in 60 minutes!
+2026-05-02 15:05:01,736 - email_client - INFO - New email detected: The Countdown Is On: Secure Your Next Career Breakthrough
+2026-05-02 15:05:02,116 - email_client - INFO - New email detected: Don’t miss Buildathon submission — $30K USD up for grabs
+2026-05-02 15:05:02,472 - email_client - INFO - New email detected: Start something with Canva Design Trends
+2026-05-02 15:05:02,816 - email_client - INFO - New email detected: AWS: Join the AI for Bharat Program
+2026-05-02 15:05:03,180 - email_client - INFO - New email detected: Monday Mobile Drop
+2026-05-02 15:05:03,589 - email_client - INFO - New email detected: Deploying apps with Streamlit Community Cloud  🚀
+2026-05-02 15:05:03,969 - email_client - INFO - New email detected: Your weekly learning snapshot is here 📊
+2026-05-02 15:05:04,301 - email_client - INFO - New email detected: Not sure where to start with GenAI? This helps.
+2026-05-02 15:05:04,643 - email_client - INFO - New email detected: Skip the download step
+2026-05-02 15:05:04,988 - email_client - INFO - New email detected: Call for Paper | AI-SIIS 2026 | KL University – Aziz Nagar Campus, Hyderabad, India.
+2026-05-02 15:05:05,328 - email_client - INFO - New email detected: Still Building for Buildathon? Apply for a Free Dreamflow Upgrade
+2026-05-02 15:05:05,660 - email_client - INFO - New email detected: Webinar on "IEEE Reconnect and Renew"
+2026-05-02 15:05:06,019 - email_client - INFO - New email detected: [December] State of Agent Engineering, LangSmith Polly, and
+ Debugging Voice Agents
+2026-05-02 15:05:06,408 - email_client - INFO - New email detected: Wednesday Web Drop
+2026-05-02 15:05:06,835 - email_client - INFO - New email detected: ✨ ₹7,499 sale ends soon. Get Coursera Plus today.
+2026-05-02 15:05:07,182 - email_client - INFO - New email detected: ICSPCC 2026 CALL FOR PAPERS
+2026-05-02 15:05:08,069 - email_client - INFO - New email detected: 🎟️ Win a Lifetime account inProton’s Charity Fundraiser!
+2026-05-02 15:05:08,550 - email_client - INFO - New email detected: Top Stories of 2025! Big AI Poaches Talent, Reasoning Models Boost
+ Performance, Agents Write Code, Data Centers Drive GDP, China Turns the
+ Tables
+2026-05-02 15:05:08,905 - email_client - INFO - New email detected: Welcome to Bangalore Computer Vision Meetup
+2026-05-02 15:05:09,299 - email_client - INFO - New email detected: Enroll today: AI in Healthcare Capstone with Stanford University
+2026-05-02 15:05:09,661 - email_client - INFO - New email detected: Upcoming IEEE IC SDA Webinar on SDG 12 – Sustainability Factors for AI Computing
+2026-05-02 15:05:10,036 - email_client - INFO - New email detected: For you in Zerah Labs’s Space: To Do List
+2026-05-02 15:05:10,425 - email_client - INFO - New email detected: IEEE Ethics and Member Conduct Committee
+2026-05-02 15:05:10,791 - email_client - INFO - New email detected: Hack4Delhi – National Level Hackathon | Delhi Calling Innovators
+2026-05-02 15:05:11,140 - email_client - INFO - New email detected: Monday Mobile Drop
+2026-05-02 15:05:11,514 - email_client - INFO - New email detected: Ready: Deep Learning    
+2026-05-02 15:05:12,004 - email_client - INFO - New email detected: Call for Papers – IEEE GSEACT 2026: Conference Record Number: - 68539
+2026-05-02 15:05:12,558 - email_client - INFO - New email detected: Progress update: Missed a week? No big deal
+2026-05-02 15:05:12,969 - email_client - INFO - New email detected: Still building GenAI the hard way? Try this.
+2026-05-02 15:05:13,343 - email_client - INFO - New email detected: Must have for socials: photo animation
+2026-05-02 15:05:13,861 - email_client - INFO - New email detected: Robotics News
+2026-05-02 15:05:14,324 - email_client - INFO - New email detected: Thank you for building with Gemma
+2026-05-02 15:05:14,663 - email_client - INFO - New email detected: Reminder: 5 days to submit your dreamflow project
+2026-05-02 15:05:15,445 - email_client - INFO - New email detected: Wednesday Web Drop
+2026-05-02 15:05:15,802 - email_client - INFO - New email detected:         You’re 3 days away from starting a learning streak
+2026-05-02 15:05:16,365 - email_client - INFO - New email detected: 👋 Welcome to Medium
+2026-05-02 15:05:16,849 - email_client - INFO - New email detected: New Year Greetings from the Chair - IEEE India Council
+2026-05-02 15:05:17,284 - email_client - INFO - New email detected: Why Reading More Books Wasn’t Making Me Smarter | Shruti Mangawa in Code Like A Girl
+2026-05-02 15:05:17,676 - email_client - INFO - New email detected: We still believe the internet should make you smarter
+2026-05-02 15:05:18,052 - email_client - INFO - New email detected: Happy New Year from IEEE
+2026-05-02 15:05:18,401 - email_client - INFO - New email detected: Urgent: Complete Your Dreamflow Signup to Unlock Submission
+2026-05-02 15:05:18,769 - email_client - INFO - New email detected: Why Reading More Books Wasn’t Making Me Smarter | Shruti Mangawa in Code Like A Girl
+2026-05-02 15:05:19,199 - email_client - INFO - New email detected: Buildathon Submission Deadline Extended
+2026-05-02 15:05:19,581 - email_client - INFO - New email detected: Screen time you won’t regret. Try Medium’smobile app.
+2026-05-02 15:05:19,976 - email_client - INFO - New email detected: Action required: Finish setting up your account
+2026-05-02 15:05:20,538 - email_client - INFO - New email detected: New Year Special! Hopes for 2026 from David Cox, Adji Bousso Dieng,
+ Juan M. Lavista Ferres, Tanmay Gupta, Pengtao Xie, Sharon Zhou
+2026-05-02 15:05:20,895 - email_client - INFO - New email detected: Reminder: SUPER GYAN SUMMIT starts in 1 hour
+2026-05-02 15:05:21,285 - email_client - INFO - New email detected: The paradox of tolerance | Nate Sowder in UX Collective
+2026-05-02 15:05:21,726 - email_client - INFO - New email detected: Thanks! Your first contribution is already making an impact
+2026-05-02 15:05:22,073 - email_client - INFO - New email detected: Are you reading Medium’s best stories?
+2026-05-02 15:05:22,430 - email_client - INFO - New email detected: You’re almost there!
+2026-05-02 15:05:23,659 - email_client - INFO - New email detected: ⏰ Last chance to win a lifetime of Proton by Jan 5
+2026-05-02 15:05:24,044 - email_client - INFO - New email detected: Stop Being the Analyst and Start Being the Strategist | Weiwei Hu in
+ Product Coalition
+2026-05-02 15:05:24,427 - email_client - INFO - New email detected: Congrats on taking the first step toward effective communication
+2026-05-02 15:05:25,004 - email_client - INFO - New email detected: IEEE Students Newsletter
+2026-05-02 15:05:25,336 - email_client - INFO - New email detected: New Badge Received
+2026-05-02 15:05:25,731 - email_client - INFO - New email detected: If Discipline Feels Like Punishment, You’re Doing It Wrong | Viktoria Verde, PhD in Never Stop Writing
+2026-05-02 15:05:26,291 - email_client - INFO - New email detected: Monday Mobile Drop
+2026-05-02 15:05:26,670 - email_client - INFO - New email detected: Meet docs, Grammarly’s new AI writing surface
+2026-05-02 15:05:27,035 - email_client - INFO - New email detected: Don’t miss Jensen Huang’s CES livestream tomorrow
+2026-05-02 15:05:27,400 - email_client - INFO - New email detected: IEEE Spectrum January Issue Now Available
+2026-05-02 15:05:27,773 - email_client - INFO - New email detected: Do you know about your stellar stats from last week?
+2026-05-02 15:05:28,116 - email_client - INFO - New email detected: CSS Mario, Squishy Buttons, and Genuary Begins
+2026-05-02 15:05:28,458 - email_client - INFO - New email detected: Wondering how others succeed with GenAI?
+2026-05-02 15:05:28,877 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 15:05:29,283 - email_client - INFO - New email detected: Recommended: image blur
+2026-05-02 15:05:29,648 - email_client - INFO - New email detected: Why Is Undressing For Rich Men A Girl’s Best Career Option? | Linda Caroll in Fourth Wave
+2026-05-02 15:05:29,999 - email_client - INFO - New email detected: Let’s get down to business 📈
+2026-05-02 15:05:30,345 - email_client - INFO - New email detected: Call for Papers | IEEE SPACE 2026 | July 19 - 21, 2026
+2026-05-02 15:05:30,692 - email_client - INFO - New email detected: Get Started with Tools for Building AI Applications
+2026-05-02 15:05:31,054 - email_client - INFO - New email detected: Thanks for your recent contributions
+2026-05-02 15:05:31,448 - email_client - INFO - New email detected: AI Alert
+2026-05-02 15:05:31,815 - email_client - INFO - New email detected: How to Create a Life You Love | Jason McBride
+2026-05-02 15:05:32,187 - email_client - INFO - New email detected: Wednesday Web Drop
+2026-05-02 15:05:32,538 - email_client - INFO - New email detected: Action Required: Complete your dreamflow Buildathon submission
+2026-05-02 15:05:32,871 - email_client - INFO - New email detected: Call for Papers – IEEE IEACon 2026 | JW Marriott Hotel KL, Malaysia | 7–8 Sept 2026
+2026-05-02 15:05:33,347 - email_client - INFO - New email detected: 🎯 Your Reservation is Confirmed - AI Tinkerers Tel Aviv: Who Shipped This?
+2026-05-02 15:05:33,690 - email_client - INFO - New email detected: Reminder: Call for Papers – IEEE GSEACT 2026: Conference Record Number: - 68539
+2026-05-02 15:05:34,050 - email_client - INFO - New email detected: ₹7,999 Sale: Skill up with Microsoft in the new year
+2026-05-02 15:05:34,412 - email_client - INFO - New email detected: JAYARAGUL, Join Your First Contest and Win 200 LeetCoins!
+2026-05-02 15:05:34,831 - email_client - INFO - New email detected: Jayaragul, Your Member Benefits Bulletin is Here!
+2026-05-02 15:05:35,190 - email_client - INFO - New email detected: [Docker] You + Docker = Ready for Action
+2026-05-02 15:05:35,577 - email_client - INFO - New email detected: How I Revise DSA Every Saturday (Even When I Wake Up at 12) |
+ Himanshu Singour
+2026-05-02 15:05:35,917 - email_client - INFO - New email detected: Ready to submit? Your dreamflow submission guide
+2026-05-02 15:05:36,283 - email_client - INFO - New email detected: Save €171 now and skill up with Microsoft all year
+2026-05-02 15:05:36,639 - email_client - INFO - New email detected: Your voice is strong. Pro makes it sharp.
+2026-05-02 15:05:37,143 - email_client - INFO - New email detected: Competition Launch: Stanford RNA 3D Folding Part 2
+2026-05-02 15:05:42,204 - email_client - INFO - New email detected: Your Personalized Developer News from NVIDIA
+2026-05-02 15:05:44,367 - email_client - INFO - New email detected: Men Who Build Healthy Relationships with Women Understand These 15
+ Things | James Michael Sama
+2026-05-02 15:05:44,874 - email_client - INFO - New email detected: LLMs Go To Confession, Automated Scientific Research, What Copilot
+ Users Want, Reasoning For Less
+2026-05-02 15:05:45,225 - email_client - INFO - New email detected: Andrew Baker on Browser-Native AI Agents, Playwright Tricks, and the
+ Future of Web Automation (AI Tinkerers - "One-Shot")
+2026-05-02 15:05:45,586 - email_client - INFO - New email detected: When You Get Love Bombed by the Emotionally Unavailable Man | Crystal
+ Jackson in Publishous
+2026-05-02 15:05:45,949 - email_client - INFO - New email detected: Make your mark with Pro for 50% off
+2026-05-02 15:05:46,362 - email_client - INFO - New email detected: Are you ready to level up your AI skills?
+2026-05-02 15:05:46,745 - email_client - INFO - New email detected: Why Smart People Often Struggle to Build Trust | May Pang in Wise &
+ Well
+2026-05-02 15:05:47,094 - email_client - INFO - New email detected: Hey, we have a question for you 🤔
+2026-05-02 15:05:47,699 - email_client - INFO - New email detected: Monday Mobile Drop
+2026-05-02 15:05:48,159 - email_client - INFO - New email detected: Take 50% off Pro. Take back your day.
+2026-05-02 15:05:48,565 - email_client - INFO - New email detected: AI Dev returns to San Francisco — now a two-day event!
+2026-05-02 15:05:48,974 - email_client - INFO - New email detected: Reminder: IEEE Spectrum January Issue Now Available
+2026-05-02 15:05:49,382 - email_client - INFO - New email detected: 📝 See what you’ve achieved + save 50% on Pro!
+2026-05-02 15:05:49,791 - email_client - INFO - New email detected: Robotics News
+2026-05-02 15:05:50,145 - email_client - INFO - New email detected: Time for your next post?
+2026-05-02 15:05:50,621 - email_client - INFO - New email detected: Thanks for your recent contributions
+2026-05-02 15:05:50,954 - email_client - INFO - New email detected: Updates to how privacy settings work on Play
+2026-05-02 15:05:51,408 - email_client - INFO - New email detected: Don’t Talk English to Your LLM | Rod Johnson
+2026-05-02 15:05:52,294 - email_client - INFO - New email detected: Community Spotlights • Issue #13 (AI Tinkerers - Post-Training)
+2026-05-02 15:05:52,733 - email_client - INFO - New email detected: Limited Release: Claim your free dreamflow Hobby Plan upgrade for
+ Buildathon
+2026-05-02 15:05:53,120 - email_client - INFO - New email detected: May/June 2025 Issue of IEEE Potentials Is Now Available
+2026-05-02 15:05:53,472 - email_client - INFO - New email detected: GTC 2026 session catalog is live. Plan your AI experience.
+2026-05-02 15:05:53,829 - email_client - INFO - New email detected: Hackathon Launch: The MedGemma Impact Challenge 
+2026-05-02 15:05:54,267 - email_client - INFO - New email detected: Gemini API: 5x higher file size limits + new cloud file input methods
+2026-05-02 15:05:54,705 - email_client - INFO - New email detected: The End of Dashboards and Design Systems | Michal Malewicz
+2026-05-02 15:05:55,068 - email_client - INFO - New email detected: Wednesday Web Drop
+2026-05-02 15:05:55,407 - email_client - INFO - New email detected: Introducing Community Benchmarks on Kaggle!
+2026-05-02 15:05:55,838 - email_client - INFO - New email detected: Your 2025 learning dream journal awaits
+2026-05-02 15:05:56,199 - email_client - INFO - New email detected: Webinar: Effective context engineering for AI
+2026-05-02 15:05:56,811 - email_client - INFO - New email detected: 🧭 Ends soon! ₹7,999/year for your AI and ML career journey
+2026-05-02 15:05:57,504 - email_client - INFO - New email detected: Cast Your Vote: IEEE SMC Society BoG Elections
+2026-05-02 15:05:57,889 - email_client - INFO - New email detected: Hey Jayaragul, we miss you...
+2026-05-02 15:05:58,240 - email_client - INFO - New email detected: The 5-Minute Mental Reset That Actually Works | Sam Liberty in Age of
+ Awareness
+2026-05-02 15:05:58,578 - email_client - INFO - New email detected: Stay ahead: Renew your IEEE student membership
+2026-05-02 15:05:59,026 - email_client - INFO - New email detected: Reminder: AI Tinkerers Tel Aviv: Who Shipped This? is soon!
+2026-05-02 15:05:59,377 - email_client - INFO - New email detected: 🧭  Ends soon! Save $200 along your AI and ML career journey 
+2026-05-02 15:05:59,765 - email_client - INFO - New email detected: contrast-color(), SVG Shadows, and Superellipse Stunts
+2026-05-02 15:06:00,135 - email_client - INFO - New email detected: [Call for Papers] IEEE CONECCT 2026 | June 2-5, 2026 | Bangalore
+2026-05-02 15:06:00,491 - email_client - INFO - New email detected: Webinar: Get your team AI infrastructure certified
+2026-05-02 15:06:00,865 - email_client - INFO - New email detected: Ready for work, Jayaragul? Here’s how to win clients in 2026
+2026-05-02 15:06:01,327 - email_client - INFO - New email detected: How I Lost My Creative Soul | Paul Yee in The Narrative Arc
+2026-05-02 15:06:01,770 - email_client - INFO - New email detected: Governments vs. Grok, Meta Buys Agent Tech, Healthcare Chatbots,
+ Limits of AI-Powered Retrieval
+2026-05-02 15:06:02,382 - email_client - INFO - New email detected: The Unsexy Way I’ve Made a Living as a Coder for 15 Years | R. Paulo Delgado in The Startup
+2026-05-02 15:06:02,732 - email_client - INFO - New email detected: Connect with our developer community
+2026-05-02 15:06:03,100 - email_client - INFO - New email detected: The AI Bubble Is About To Burst, But The Next Bubble Is Already
+ Growing | Will Lockett
+2026-05-02 15:06:03,446 - email_client - INFO - New email detected: Folder shared with you: ‘Association photos’
+2026-05-02 15:06:03,866 - email_client - INFO - New email detected: Why nobody can read anymore | Kartscrut in Bootcamp
+2026-05-02 15:06:04,240 - email_client - INFO - New email detected: Monday Mobile Drop
+2026-05-02 15:06:04,580 - email_client - INFO - New email detected: ✨ Meet your suggested connections for AI Tinkerers Tel Aviv: Who Shipped This?!
+2026-05-02 15:06:04,950 - email_client - INFO - New email detected: Someone had an amazing week last week! (It's you.)
+2026-05-02 15:06:05,293 - email_client - INFO - New email detected: [CodePen Spark] The Most Hearted of 2025
+2026-05-02 15:06:05,704 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 15:06:06,149 - email_client - INFO - New email detected: Recommended: Photo Effects
+2026-05-02 15:06:06,717 - email_client - INFO - New email detected: Your QR Code & Event Details for Tonight's Event - AI Tinkerers Tel
+ Aviv: Who Shipped This?
+2026-05-02 15:06:07,059 - email_client - INFO - New email detected: See you in 8 Hours: AI Tinkerers Tel Aviv - Who Shipped This?
+2026-05-02 15:06:07,446 - email_client - INFO - New email detected: How to Learn Multiple Languages at the Same Time | Luciano Latouche
+ in Language Lab
+2026-05-02 15:06:07,818 - email_client - INFO - New email detected: Missing out on the GenAI Game Changer?
+2026-05-02 15:06:08,221 - email_client - INFO - New email detected: Direct App Submissions Are Now Open on dreamflow BUILDATHON
+2026-05-02 15:06:08,571 - email_client - INFO - New email detected: AI Tinkerers Tel Aviv: Who Shipped This? – where exactly the event take place ? (Alon Refaeli – Tel Aviv)
+2026-05-02 15:06:09,030 - email_client - INFO - New email detected: Call for Paper | AI-SIIS 2026 | September 24–26, 2026
+2026-05-02 15:06:09,511 - email_client - INFO - New email detected: 📝 Your voice matters! How was AI Tinkerers Tel Aviv: Who Shipped This?? (2-minute survey)
+2026-05-02 15:06:09,862 - email_client - INFO - New email detected: 📝 Thanks for joining us at AI Tinkerers Tel Aviv: Who Shipped This? - please share your feedback
+2026-05-02 15:06:10,204 - email_client - INFO - New email detected: [Call for Papers] 2026 IEEE Region 10 Conference (TENCON) 2026, Bali, Indonesia
+2026-05-02 15:06:10,629 - email_client - INFO - New email detected: AI Alert
+2026-05-02 15:06:10,961 - email_client - INFO - New email detected: Call for Papers – IEEE GSEACT 2026: Extended Deadline – 15 February
+2026-05-02 15:06:11,348 - email_client - INFO - New email detected: What good writing looks like | Rita Kind-Envy in UX Collective
+2026-05-02 15:06:11,756 - email_client - INFO - New email detected: Note shared with you: ‘Open-Source Web-Based Tools Similar to…’
+2026-05-02 15:06:12,140 - email_client - INFO - New email detected: Quick Check-in: Getting your dreamflow project ready for the $30k
+ prize
+2026-05-02 15:06:12,554 - email_client - INFO - New email detected: Create amazing, high-quality videos
+2026-05-02 15:06:12,918 - email_client - INFO - New email detected: Wednesday Web Drop
+2026-05-02 15:06:13,256 - email_client - INFO - New email detected: Ready to ship with Render?
+2026-05-02 15:06:13,627 - email_client - INFO - New email detected: Thank you for contributing to a better world
+2026-05-02 15:06:14,001 - email_client - INFO - New email detected: What Your Therapist Knows But Won’t Tell You: Confessions From Inside the Therapy Room | Constantin Patrascu
+2026-05-02 15:06:14,385 - email_client - INFO - New email detected: 🗓️ 3 Days Left: Your guide to a winning submission
+2026-05-02 15:06:14,718 - email_client - INFO - New email detected: Update to Render's list of subprocessors
+2026-05-02 15:06:15,091 - email_client - INFO - New email detected: Write faster with ChatGPT
+2026-05-02 15:06:15,466 - email_client - INFO - New email detected: Live video with Sebastian Raschka, PhD, Jasmine Sun, and Timothy B. Lee now:
+ SAIL Live: Claude Code w/ Tim Lee & Sebastian Raschka
+2026-05-02 15:06:15,887 - email_client - INFO - New email detected: Your Personalized Developer News from NVIDIA
+2026-05-02 15:06:16,365 - email_client - INFO - New email detected: What Would a US Invasion of Greenland Actually Look Like? | Wes
+ O'Donnell
+2026-05-02 15:06:17,122 - email_client - INFO - New email detected: Self-Driving Reasoning Models, ChatGPT Adds Ads, Apple's Deal with
+ Google, 3D Generation Pronto
+2026-05-02 15:06:17,561 - email_client - INFO - New email detected: This Week in Neo4j: Context Graphs, Dify, Cypher, GraphRAG and more
+2026-05-02 15:06:17,943 - email_client - INFO - New email detected: Level Up Your AI Skills with These Stanford Online Courses
+2026-05-02 15:06:18,347 - email_client - INFO - New email detected: Submit to unlock: The Buildathon Builder Badge
+2026-05-02 15:06:18,723 - email_client - INFO - New email detected: Why You Should Keep an Ugly Notebook | Jason McBride
+2026-05-02 15:06:19,071 - email_client - INFO - New email detected: ⏳ Time's almost up! Save $200 and see how Coursera Plus is priceless
+2026-05-02 15:06:19,413 - email_client - INFO - New email detected: ⏳ Final 48 Hours: Submit your dreamflow app now!
+2026-05-02 15:06:19,768 - email_client - INFO - New email detected: Did Science Kill Philosophy? | Pierz Newton-John in Philosophy Today
+2026-05-02 15:06:20,139 - email_client - INFO - New email detected: Buildathon: Submissions Close Tonight at 11:59 PM PST
+2026-05-02 15:06:20,521 - email_client - INFO - New email detected: Final Hours: Dreamflow Buildathon Portal Closes Tonight
+2026-05-02 15:06:20,861 - email_client - INFO - New email detected: 2 Hours Left: Submit Your dreamflow Buildathon Project
+2026-05-02 15:06:21,264 - email_client - INFO - New email detected: Fireside Chat 2.0
+2026-05-02 15:06:21,626 - email_client - INFO - New email detected: A New ‘DeepSeek Moment’? Memory, Not Scale | Ignacio de Gregorio
+2026-05-02 15:06:22,081 - email_client - INFO - New email detected: Monday Mobile Drop
+2026-05-02 15:06:22,673 - email_client - INFO - New email detected: Are You in Love with Grammarly on Chrome? Please Let Us Know!
+2026-05-02 15:06:23,113 - email_client - INFO - New email detected: Expanding Galleries, JS Physics, and Pure CSS Carousels
+2026-05-02 15:06:23,477 - email_client - INFO - New email detected: Your productivity is soaring
+2026-05-02 15:06:23,815 - email_client - INFO - New email detected: The easiest way to launch scalable web services 
+2026-05-02 15:06:24,279 - email_client - INFO - New email detected: Webinar: Effective context engineering for AI
+2026-05-02 15:06:24,669 - email_client - INFO - New email detected: Your stories, but better
+2026-05-02 15:06:25,043 - email_client - INFO - New email detected: Building a Tiny GPU to Understand AI Hardware Engineering | Fareed
+ Khan in Level Up Coding
+2026-05-02 15:06:25,409 - email_client - INFO - New email detected: Product Updates: Flutter 3.38.5 Upgrade
+2026-05-02 15:06:25,782 - email_client - INFO - New email detected: 💟 Get free delivery onValentine’s Day gifts
+2026-05-02 15:06:26,453 - email_client - INFO - New email detected: Get the latest physical AI and robotics news
+2026-05-02 15:06:26,903 - email_client - INFO - New email detected: Reminder: AI Dev returns to San Francisco — now a two-day event!
+2026-05-02 15:06:27,873 - email_client - INFO - New email detected: The Best AI Tools for 2026 | The PyCoach in Artificial Corner
+2026-05-02 15:06:28,305 - email_client - INFO - New email detected: Wednesday Web Drop + We're hiring Product Designer!
+2026-05-02 15:06:28,682 - email_client - INFO - New email detected: [CodePen Spark] Anchors Aweigh!
+2026-05-02 15:06:29,098 - email_client - INFO - New email detected: Webinar: Build Smarter GenAI Apps With Neo4j
+2026-05-02 15:06:29,457 - email_client - INFO - New email detected: 🚨 Final days: ₹7,999 offer ends soon. Gain high-income skills.
+2026-05-02 15:06:29,823 - email_client - INFO - New email detected: Folder shared with you: ‘my info’
+2026-05-02 15:06:30,267 - email_client - INFO - New email detected: What Your Therapist Knows But Won’t Tell You About Your Marriage: Confessions From a Couples… | Constantin Patrascu
+2026-05-02 15:06:30,659 - email_client - INFO - New email detected: 🚨 Final days to save $200 and gain high-income skills
+2026-05-02 15:06:31,023 - email_client - INFO - New email detected: Easy self-care you can start today
+2026-05-02 15:06:31,396 - email_client - INFO - New email detected: 📌 Mark Your Calendar: Live Game Arena Event This Monday! 
+2026-05-02 15:06:31,805 - email_client - INFO - New email detected: Reading vs. Listening: The Best Way to Learn, According to
+ Neuroscience | The Conversation U.S. in Wise & Well
+2026-05-02 15:06:32,198 - email_client - INFO - New email detected: Develop on Unreal Engine with NVIDIA RTX
+2026-05-02 15:06:32,647 - email_client - INFO - New email detected: Agents Go Shopping, Intelligence Redefined, Better Text in
+ Pictures, Higher Engagement Means Worse Alignment
+2026-05-02 15:06:33,069 - email_client - INFO - New email detected: 😰 Only 4 days left to save $200 off Coursera Plus
+2026-05-02 15:06:33,439 - email_client - INFO - New email detected: The easiest way to launch scalable web services 
+2026-05-02 15:06:33,826 - email_client - INFO - New email detected: Sam Altman Just Dropped 8 Hard Truths About the Future of AI | Shane
+ Collins in Activated Thinker
+2026-05-02 15:06:34,171 - email_client - INFO - New email detected: Save big on GTC 2026 with early-bird pricing, ending this Monday
+2026-05-02 15:06:34,522 - email_client - INFO - New email detected: 🚨 ₹7,999/year ends tomorrow: Take advantage of all Coursera Plus offers
+2026-05-02 15:06:34,887 - email_client - INFO - New email detected: All The Basics That You Need To Know About LLMs | Dr. Ashish Bamania
+ in Level Up Coding
+2026-05-02 15:06:35,270 - email_client - INFO - New email detected: I Wanted to Be So Many Things | Milena Babic in Thought Thinkers
+2026-05-02 15:06:35,649 - email_client - INFO - New email detected: IEEE Spectrum February Issue Now Available
+2026-05-02 15:06:36,022 - email_client - INFO - New email detected: IEEE SSIT Technically Co-Sponsored Conference – SASIGD 2026 | Call for Papers & Reviewers
+2026-05-02 15:06:36,362 - email_client - INFO - New email detected: Get the most out of Grammarly
+2026-05-02 15:06:36,797 - email_client - INFO - New email detected:  📺 The Game Arena is Open: Watch AI models tackle Poker, Werewolf and Chess
+2026-05-02 15:06:37,163 - email_client - INFO - New email detected: cqi Units in Action, Search Text Highlights, and Custom Select Menus
+2026-05-02 15:06:37,516 - email_client - INFO - New email detected: Call for Papers: IEEE R10 HTC 2026, Bangkok, Thailand, 26-28 Oct
+2026-05-02 15:06:37,928 - email_client - INFO - New email detected: The Institute Alert
+2026-05-02 15:06:40,329 - email_client - INFO - New email detected: We're donating over $1.27M to defend digital rights
+2026-05-02 15:06:40,700 - email_client - INFO - New email detected: Early Bird for AI Dev 26 ends soon!
+2026-05-02 15:06:41,257 - email_client - INFO - New email detected: If She Has These 20 Traits: Marry Her | James Michael Sama
+2026-05-02 15:06:41,707 - email_client - INFO - New email detected: Welcome to DeepLearning.AI Short Courses 
+2026-05-02 15:06:42,122 - email_client - INFO - New email detected: Mobile Weekly Drop
+2026-05-02 15:06:42,519 - email_client - INFO - New email detected: Catch the Canva Create Keynote from home
+2026-05-02 15:06:42,878 - email_client - INFO - New email detected: AI Alert
+2026-05-02 15:06:43,234 - email_client - INFO - New email detected: When Letting Go Is the Healthiest Thing You Can Do | Annie
+ Tanasugarn, PhD in Invisible Illness
+2026-05-02 15:06:43,594 - email_client - INFO - New email detected: Wednesday Web Drop
+2026-05-02 15:06:43,949 - email_client - INFO - New email detected: IEEE Xplore Author Alert - Anuradha Annaswamy
+2026-05-02 15:06:44,368 - email_client - INFO - New email detected: Reminder: Call for Paper | AI-SIIS 2026 | September 24–26, 2026
+2026-05-02 15:06:44,945 - email_client - INFO - New email detected: Webinar: Build Explainable AI With Graph Intelligence
+2026-05-02 15:06:45,297 - email_client - INFO - New email detected: I Rewrote A Java Microservice In Rust And Lost My Job | Noah
+ Byteforge
+2026-05-02 15:06:45,741 - email_client - INFO - New email detected: Start your career as a health and wellness coach
+2026-05-02 15:06:46,324 - email_client - INFO - New email detected: IEEE Technical Activities Spotlight Digest Q1 2026
+2026-05-02 15:06:47,342 - email_client - INFO - New email detected: 🏆 Game Arena Winners: Poker, Werewolf, and Chess 
+2026-05-02 15:06:48,035 - email_client - INFO - New email detected: Designs for your business
+2026-05-02 15:06:48,963 - email_client - INFO - New email detected: Your Personalized Developer News from NVIDIA
+2026-05-02 15:06:49,789 - email_client - INFO - New email detected: Culture Demanded my Clitoris But My Daughter Would Never Submit |
+ Nofisat Damilola in Bitchy
+2026-05-02 15:06:50,263 - email_client - INFO - New email detected: Ona now runs on Claude Opus 4.6
+2026-05-02 15:06:50,811 - email_client - INFO - New email detected: OpenClaw Runs Amok, Kimi's Open Model, Ministral Distilled,
+ Wikipedia's Partners
+2026-05-02 15:06:51,240 - email_client - INFO - New email detected: I Stopped Using ChatGPT for 30 Days. What Happened to My Brain Was
+ Terrifying. | Teja Kusireddy in Level Up Coding
+2026-05-02 15:06:51,622 - email_client - INFO - New email detected: Already have college credits? Put them to work
+2026-05-02 15:06:51,969 - email_client - INFO - New email detected: [Last Chance to Register] NODES 2025 is Nov 6
+2026-05-02 15:06:52,332 - email_client - INFO - New email detected: Life Lessons I Keep Forgetting | Jason McBride in McBride Essays
+2026-05-02 15:06:52,715 - email_client - INFO - New email detected: Webinar: Build Smarter GenAI Apps With Neo4j
+2026-05-02 15:06:53,117 - email_client - INFO - New email detected: How Great Leaders Communicate | Sarah Cordivano in Psychology of
+ Workplaces
+2026-05-02 15:06:53,459 - email_client - INFO - New email detected: 👋 Hi JAYARAGUL, welcome to Apify!
+2026-05-02 15:06:53,869 - email_client - INFO - New email detected: Monday Mobile Drop
+2026-05-02 15:06:54,380 - email_client - INFO - New email detected: [Action Advised] Review Google Cloud credential security best practices 
+ 
+2026-05-02 15:06:54,759 - email_client - INFO - New email detected: Start using Grammarly outside of your browser
+2026-05-02 15:06:55,291 - email_client - INFO - New email detected: You have your eye on the prize 🥇
+2026-05-02 15:06:55,780 - email_client - INFO - New email detected: Explore This Short Course: Agent Skills with Anthropic
+2026-05-02 15:06:56,190 - email_client - INFO - New email detected: There Are Only Five Rules In Life (According to Carl Jung) | Andy
+ Murphy
+2026-05-02 15:06:56,597 - email_client - INFO - New email detected: Welcome to Napkin 🎉
+2026-05-02 15:06:57,000 - email_client - INFO - New email detected: Hey, we have a question for you 🤔
+2026-05-02 15:06:57,378 - email_client - INFO - New email detected: How to Become Ridiculously More Creative | Viktoria Verde, PhD in
+ Write A Catalyst
+2026-05-02 15:06:57,717 - email_client - INFO - New email detected: Integrate Actors into your workflows
+2026-05-02 15:06:58,065 - email_client - INFO - New email detected: Wednesday Web Drop
+2026-05-02 15:06:58,413 - email_client - INFO - New email detected: Learn to use A2A to connect agents across different frameworks and
+ teams
+2026-05-02 15:06:58,782 - email_client - INFO - New email detected: Register for HKN Pathways 2026: Enhance Your Professional Journey
+2026-05-02 15:06:59,160 - email_client - INFO - New email detected: Video Text, JavaScript Embroidery, and Shadow Solutions
+2026-05-02 15:08:41,474 - root - INFO - Logging initialized.
+2026-05-02 15:08:41,475 - __main__ - INFO - .env loaded from: R:\PROJECTS_GENOR\maily\email_sender\.env
+2026-05-02 15:08:41,476 - database - INFO - Database initialized successfully.
+2026-05-02 15:08:41,476 - __main__ - INFO - Agent started with interval: 60 seconds
+2026-05-02 15:08:41,476 - __main__ - INFO - Gemini model configured: gemini-2.5-flash-lite
+2026-05-02 15:08:41,476 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:08:41,477 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:08:42,810 - email_client - INFO - IMAP connection successful
+2026-05-02 15:08:44,220 - email_client - INFO - New email detected: A business degree built for real life
+2026-05-02 15:08:44,225 - email_client - INFO - New email detected: The moment you’ve been waiting for...
+2026-05-02 15:08:44,227 - email_client - INFO - New email detected: Update for Agents Demo Day: Building Real-World AI Assistants
+2026-05-02 15:08:44,230 - email_client - INFO - New email detected: Translate turns 20 and launches a top-requested feature
+2026-05-02 15:08:44,232 - email_client - INFO - New email detected: Postgres 18 GA, organization spending limits API, us-east-1 NAT gateway and
+ PrivateLink updates
+2026-05-02 15:08:44,774 - email_client - INFO - Total unread emails fetched (capped): 5
+2026-05-02 15:08:44,774 - __main__ - INFO - Unread emails found: 5
+2026-05-02 15:08:44,779 - __main__ - INFO - Skipping spam or bulk email (Too many links in email body): A business degree built for real life
+2026-05-02 15:08:44,786 - database - INFO - Email 2109 marked as processed.
+2026-05-02 15:08:44,787 - email_client - INFO - Marking email as read: 2109
+2026-05-02 15:08:47,028 - email_client - INFO - Email marked as read
+2026-05-02 15:08:47,632 - __main__ - INFO - Skipping spam or bulk email (Too many links in email body): The moment you’ve been waiting for...
+2026-05-02 15:08:47,644 - database - INFO - Email 2108 marked as processed.
+2026-05-02 15:08:47,645 - email_client - INFO - Marking email as read: 2108
+2026-05-02 15:08:49,864 - email_client - INFO - Email marked as read
+2026-05-02 15:08:51,656 - email_client - INFO - Preparing reply to: cal-9hctUllrfycyvkw@calendar.luma-mail.com
+2026-05-02 15:08:51,664 - email_client - INFO - Connecting to SMTP server...
+2026-05-02 15:08:54,926 - email_client - INFO - Reply sent successfully
+2026-05-02 15:08:55,199 - database - INFO - Email 2107 marked as processed.
+2026-05-02 15:08:55,200 - email_client - INFO - Marking email as read: 2107
+2026-05-02 15:08:57,195 - email_client - INFO - Email marked as read
+2026-05-02 15:08:57,784 - __main__ - INFO - Reply sent and email marked as processed: Update for Agents Demo Day: Building Real-World AI Assistants
+2026-05-02 15:08:57,785 - __main__ - INFO - Skipping spam or bulk email (Automated sender detected): Translate turns 20 and launches a top-requested feature
+2026-05-02 15:08:57,790 - database - INFO - Email 2106 marked as processed.
+2026-05-02 15:08:57,790 - email_client - INFO - Marking email as read: 2106
+2026-05-02 15:09:00,030 - email_client - INFO - Email marked as read
+2026-05-02 15:09:02,327 - email_client - INFO - Preparing reply to: changelog@neon.tech
+2026-05-02 15:09:02,329 - email_client - INFO - Connecting to SMTP server...
+2026-05-02 15:09:05,475 - email_client - INFO - Reply sent successfully
+2026-05-02 15:09:05,751 - database - INFO - Email 2105 marked as processed.
+2026-05-02 15:09:05,752 - email_client - INFO - Marking email as read: 2105
+2026-05-02 15:09:08,150 - email_client - INFO - Email marked as read
+2026-05-02 15:09:08,780 - __main__ - INFO - Reply sent and email marked as processed: Postgres 18 GA, organization spending limits API, us-east-1 NAT gateway and
+ PrivateLink updates
+2026-05-02 15:10:08,814 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:10:08,814 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:10:10,103 - email_client - INFO - IMAP connection successful
+2026-05-02 15:10:10,912 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:10:10,913 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:11:10,997 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:11:10,998 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:11:12,323 - email_client - INFO - IMAP connection successful
+2026-05-02 15:11:13,225 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:11:13,225 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:12:13,255 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:12:13,256 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:12:14,667 - email_client - INFO - IMAP connection successful
+2026-05-02 15:12:15,750 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:12:15,750 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:13:15,784 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:13:15,785 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:13:17,677 - email_client - INFO - IMAP connection successful
+2026-05-02 15:13:18,435 - email_client - INFO - New email detected: Regarding company
+2026-05-02 15:13:19,047 - email_client - INFO - Total unread emails fetched (capped): 1
+2026-05-02 15:13:19,047 - __main__ - INFO - Unread emails found: 1
+2026-05-02 15:13:21,040 - email_client - INFO - Preparing reply to: jayaraguln23ads@srishakthi.ac.in
+2026-05-02 15:13:21,042 - email_client - INFO - Connecting to SMTP server...
+2026-05-02 15:13:25,139 - email_client - INFO - Reply sent successfully
+2026-05-02 15:13:25,658 - database - INFO - Email 2119 marked as processed.
+2026-05-02 15:13:25,659 - email_client - INFO - Marking email as read: 2119
+2026-05-02 15:13:29,381 - email_client - INFO - Email marked as read
+2026-05-02 15:13:29,932 - __main__ - INFO - Reply sent and email marked as processed: Regarding company
+2026-05-02 15:14:29,964 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:14:29,965 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:14:32,477 - email_client - INFO - IMAP connection successful
+2026-05-02 15:14:33,756 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:14:33,756 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:15:33,787 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:15:33,788 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:15:35,593 - email_client - INFO - IMAP connection successful
+2026-05-02 15:15:36,455 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:15:36,456 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:16:36,482 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:16:36,483 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:16:38,161 - email_client - INFO - IMAP connection successful
+2026-05-02 15:16:39,115 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:16:39,116 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:17:39,147 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:17:39,148 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:17:41,333 - email_client - INFO - IMAP connection successful
+2026-05-02 15:17:42,424 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:17:42,425 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:18:42,459 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:18:42,459 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:18:44,289 - email_client - INFO - IMAP connection successful
+2026-05-02 15:18:45,489 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:18:45,492 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:19:45,553 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:19:45,554 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:19:47,361 - email_client - INFO - IMAP connection successful
+2026-05-02 15:19:48,448 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:19:48,449 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:20:48,484 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:20:48,484 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:20:50,114 - email_client - INFO - IMAP connection successful
+2026-05-02 15:20:51,200 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:20:51,200 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:21:25,033 - root - INFO - Logging initialized.
+2026-05-02 15:21:25,033 - __main__ - INFO - .env loaded from: R:\PROJECTS_GENOR\maily\email_sender\.env
+2026-05-02 15:21:25,034 - database - INFO - Database initialized successfully.
+2026-05-02 15:21:25,034 - __main__ - INFO - Agent started with interval: 60 seconds
+2026-05-02 15:21:25,035 - __main__ - INFO - Gemini model configured: gemini-2.5-flash-lite
+2026-05-02 15:21:25,037 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:21:25,037 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:21:26,590 - email_client - INFO - IMAP connection successful
+2026-05-02 15:21:27,475 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:21:27,475 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:22:27,506 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:22:27,507 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:22:29,225 - email_client - INFO - IMAP connection successful
+2026-05-02 15:22:29,846 - email_client - INFO - New email detected: Hi,
+2026-05-02 15:22:30,416 - email_client - INFO - Total unread emails fetched (capped): 1
+2026-05-02 15:22:30,416 - __main__ - INFO - Unread emails found: 1
+2026-05-02 15:22:32,471 - email_client - INFO - Preparing reply to: jayaraguln23ads@srishakthi.ac.in
+2026-05-02 15:22:32,478 - email_client - INFO - Connecting to SMTP server...
+2026-05-02 15:22:36,951 - email_client - INFO - Reply sent successfully
+2026-05-02 15:22:37,439 - database - INFO - Email 2120 marked as processed.
+2026-05-02 15:22:37,439 - email_client - INFO - Marking email as read: 2120
+2026-05-02 15:22:40,615 - email_client - INFO - Email marked as read
+2026-05-02 15:22:41,218 - __main__ - INFO - Reply sent and email marked as processed: Hi,
+2026-05-02 15:23:41,254 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:23:41,255 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:23:42,947 - email_client - INFO - IMAP connection successful
+2026-05-02 15:23:43,883 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:23:43,883 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:24:43,923 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:24:43,924 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:24:45,269 - email_client - INFO - IMAP connection successful
+2026-05-02 15:24:46,135 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:24:46,136 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:25:46,170 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:25:46,171 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:25:47,477 - email_client - INFO - IMAP connection successful
+2026-05-02 15:25:48,297 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:25:48,298 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:26:48,328 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:26:48,328 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:26:49,722 - email_client - INFO - IMAP connection successful
+2026-05-02 15:26:50,635 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:26:50,635 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:27:50,662 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:27:50,662 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:27:52,141 - email_client - INFO - IMAP connection successful
+2026-05-02 15:27:53,024 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:27:53,024 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:28:53,052 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:28:53,053 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:28:54,554 - email_client - INFO - IMAP connection successful
+2026-05-02 15:28:55,519 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:28:55,519 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:29:55,557 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:29:55,557 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:29:56,935 - email_client - INFO - IMAP connection successful
+2026-05-02 15:29:57,857 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:29:57,858 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:30:57,887 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:30:57,888 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:30:59,287 - email_client - INFO - IMAP connection successful
+2026-05-02 15:31:00,180 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:31:00,180 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:32:00,205 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:32:00,206 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:32:01,728 - email_client - INFO - IMAP connection successful
+2026-05-02 15:32:02,830 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:32:02,831 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:33:02,859 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:33:02,859 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:33:04,850 - email_client - INFO - IMAP connection successful
+2026-05-02 15:33:05,926 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:33:05,926 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:34:05,950 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:34:05,951 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:34:07,323 - email_client - INFO - IMAP connection successful
+2026-05-02 15:34:08,182 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:34:08,182 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:35:08,206 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:35:08,206 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:35:09,765 - email_client - INFO - IMAP connection successful
+2026-05-02 15:35:10,713 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:35:10,713 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:36:10,743 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:36:10,743 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:36:12,144 - email_client - INFO - IMAP connection successful
+2026-05-02 15:36:13,022 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:36:13,022 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:37:13,056 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:37:13,057 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:37:15,375 - email_client - INFO - IMAP connection successful
+2026-05-02 15:37:16,681 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:37:16,682 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:38:16,712 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:38:16,712 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:38:18,437 - email_client - INFO - IMAP connection successful
+2026-05-02 15:38:19,539 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:38:19,540 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:39:19,570 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:39:19,571 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:39:21,122 - email_client - INFO - IMAP connection successful
+2026-05-02 15:39:22,075 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:39:22,075 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:40:22,107 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:40:22,108 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:40:23,583 - email_client - INFO - IMAP connection successful
+2026-05-02 15:40:24,565 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:40:24,566 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:41:24,591 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:41:24,592 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:41:25,993 - email_client - INFO - IMAP connection successful
+2026-05-02 15:41:26,889 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:41:26,889 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:42:26,920 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:42:26,922 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:42:28,540 - email_client - INFO - IMAP connection successful
+2026-05-02 15:42:29,433 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:42:29,434 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:43:29,460 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:43:29,460 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:43:31,875 - email_client - INFO - IMAP connection successful
+2026-05-02 15:43:33,189 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:43:33,189 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:44:33,217 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:44:33,217 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:44:34,873 - email_client - INFO - IMAP connection successful
+2026-05-02 15:44:35,902 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:44:35,902 - __main__ - INFO - Unread emails found: 0
+2026-05-02 15:45:35,932 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 15:45:35,933 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 15:45:37,595 - email_client - INFO - IMAP connection successful
+2026-05-02 15:45:38,568 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 15:45:38,568 - __main__ - INFO - Unread emails found: 0
+2026-05-02 16:16:38,607 - root - INFO - Logging initialized.
+2026-05-02 16:16:38,607 - __main__ - INFO - .env loaded from: R:\PROJECTS_GENOR\maily\email_sender\.env
+2026-05-02 16:16:38,620 - database - INFO - Database initialized successfully.
+2026-05-02 16:16:38,620 - __main__ - INFO - Agent started with interval: 60 seconds
+2026-05-02 16:16:38,620 - __main__ - INFO - Gemini model configured: gemini-2.5-flash-lite
+2026-05-02 16:16:38,621 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 16:16:38,621 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 16:16:41,391 - email_client - INFO - IMAP connection successful
+2026-05-02 16:16:42,876 - email_client - INFO - New email detected: Writing with confidence starts for only ₹ 392.00 INR/month
+2026-05-02 16:16:42,878 - email_client - INFO - New email detected: 
+2026-05-02 16:16:44,027 - email_client - INFO - Total unread emails fetched (capped): 2
+2026-05-02 16:16:44,027 - __main__ - INFO - Unread emails found: 2
+2026-05-02 16:16:44,033 - __main__ - INFO - Skipping spam or bulk email (Too many links in email body): Writing with confidence starts for only ₹ 392.00 INR/month
+2026-05-02 16:16:44,079 - database - INFO - Email 2122 marked as processed.
+2026-05-02 16:16:44,082 - email_client - INFO - Marking email as read: 2122
+2026-05-02 16:16:47,521 - email_client - INFO - Email marked as read
+2026-05-02 16:16:51,370 - email_client - INFO - Preparing reply to: gayathry2610@gmail.com
+2026-05-02 16:16:51,375 - email_client - INFO - Connecting to SMTP server...
+2026-05-02 16:16:57,224 - email_client - INFO - Reply sent successfully
+2026-05-02 16:16:57,557 - database - INFO - Email 2121 marked as processed.
+2026-05-02 16:16:57,557 - email_client - INFO - Marking email as read: 2121
+2026-05-02 16:17:01,388 - email_client - INFO - Email marked as read
+2026-05-02 16:17:02,374 - __main__ - INFO - Reply sent and email marked as processed: 
+2026-05-02 16:18:02,403 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-02 16:18:02,403 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-02 16:18:03,662 - email_client - INFO - IMAP connection successful
+2026-05-02 16:18:04,945 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-02 16:18:04,946 - __main__ - INFO - Unread emails found: 0
+2026-05-03 17:58:11,896 - root - INFO - Logging initialized.
+2026-05-03 17:58:11,896 - __main__ - INFO - .env loaded from: R:\PROJECTS_GENOR\maily\email_sender\.env
+2026-05-03 17:58:11,906 - database - INFO - Database initialized successfully.
+2026-05-03 17:58:11,906 - __main__ - INFO - Agent started with interval: 60 seconds
+2026-05-03 17:58:11,909 - __main__ - INFO - Gemini model configured: gemini-2.5-flash-lite
+2026-05-03 17:58:11,909 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 17:58:11,910 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 17:58:13,657 - email_client - INFO - IMAP connection successful
+2026-05-03 17:58:14,781 - email_client - INFO - New email detected: ⏰ Agents Demo Day: Building Real-World AI Assistants is starting in 1 hour
+2026-05-03 17:58:14,786 - email_client - INFO - New email detected: Great work on your first presentation!
+2026-05-03 17:58:14,788 - email_client - INFO - New email detected: Passkey authentication added to your Canva account
+2026-05-03 17:58:14,791 - email_client - INFO - New email detected: 5 ways Claude can work with you (2/5)
+2026-05-03 17:58:14,792 - email_client - INFO - New email detected: A village boy. An IPS legend. A story India should hear.
+2026-05-03 17:58:15,401 - email_client - INFO - Total unread emails fetched (capped): 5
+2026-05-03 17:58:15,402 - __main__ - INFO - Unread emails found: 5
+2026-05-03 17:58:16,636 - email_client - INFO - Preparing reply to: cal-9hctUllrfycyvkw@calendar.luma-mail.com
+2026-05-03 17:58:16,642 - email_client - INFO - Connecting to SMTP server...
+2026-05-03 17:58:20,422 - email_client - INFO - Reply sent successfully
+2026-05-03 17:58:20,748 - database - INFO - Email 2127 marked as processed.
+2026-05-03 17:58:20,749 - email_client - INFO - Marking email as read: 2127
+2026-05-03 17:58:23,081 - email_client - INFO - Email marked as read
+2026-05-03 17:58:23,676 - __main__ - INFO - Reply sent and email marked as processed: ⏰ Agents Demo Day: Building Real-World AI Assistants is starting in 1 hour
+2026-05-03 17:58:23,677 - __main__ - INFO - Skipping spam or bulk email (Too many links in email body): Great work on your first presentation!
+2026-05-03 17:58:23,688 - database - INFO - Email 2126 marked as processed.
+2026-05-03 17:58:23,689 - email_client - INFO - Marking email as read: 2126
+2026-05-03 17:58:25,712 - email_client - INFO - Email marked as read
+2026-05-03 17:58:26,246 - __main__ - INFO - Ignoring sender (Automated or no-reply sender): no-reply@account.canva.com
+2026-05-03 17:58:26,252 - database - INFO - Email 2125 marked as processed.
+2026-05-03 17:58:26,253 - email_client - INFO - Marking email as read: 2125
+2026-05-03 17:58:28,708 - email_client - INFO - Email marked as read
+2026-05-03 17:58:29,278 - __main__ - INFO - Ignoring sender (Automated or no-reply sender): no-reply@email.claude.com
+2026-05-03 17:58:29,282 - database - INFO - Email 2124 marked as processed.
+2026-05-03 17:58:29,283 - email_client - INFO - Marking email as read: 2124
+2026-05-03 17:58:31,620 - email_client - INFO - Email marked as read
+2026-05-03 17:58:34,178 - email_client - INFO - Preparing reply to: communications@updates.successgyan.com
+2026-05-03 17:58:34,180 - email_client - INFO - Connecting to SMTP server...
+2026-05-03 17:58:37,482 - email_client - INFO - Reply sent successfully
+2026-05-03 17:58:37,831 - database - INFO - Email 2123 marked as processed.
+2026-05-03 17:58:37,831 - email_client - INFO - Marking email as read: 2123
+2026-05-03 17:58:39,942 - email_client - INFO - Email marked as read
+2026-05-03 17:58:40,486 - __main__ - INFO - Reply sent and email marked as processed: A village boy. An IPS legend. A story India should hear.
+2026-05-03 17:59:40,514 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 17:59:40,514 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 17:59:41,910 - email_client - INFO - IMAP connection successful
+2026-05-03 17:59:42,557 - email_client - INFO - New email detected: Delivery Status Notification (Failure)
+2026-05-03 17:59:43,119 - email_client - INFO - Total unread emails fetched (capped): 1
+2026-05-03 17:59:43,120 - __main__ - INFO - Unread emails found: 1
+2026-05-03 17:59:43,121 - __main__ - INFO - Ignoring sender (Automated or no-reply sender): mailer-daemon@googlemail.com
+2026-05-03 17:59:43,126 - database - INFO - Email 2128 marked as processed.
+2026-05-03 17:59:43,127 - email_client - INFO - Marking email as read: 2128
+2026-05-03 17:59:45,794 - email_client - INFO - Email marked as read
+2026-05-03 18:00:46,626 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:00:46,626 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:00:48,113 - email_client - INFO - IMAP connection successful
+2026-05-03 18:00:49,074 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:00:49,075 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:01:49,105 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:01:49,105 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:01:51,181 - email_client - INFO - IMAP connection successful
+2026-05-03 18:01:52,132 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:01:52,132 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:02:52,160 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:02:52,161 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:02:53,967 - email_client - INFO - IMAP connection successful
+2026-05-03 18:02:55,057 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:02:55,058 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:03:55,088 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:03:55,088 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:03:56,828 - email_client - INFO - IMAP connection successful
+2026-05-03 18:03:57,817 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:03:57,817 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:04:57,843 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:04:57,843 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:04:59,575 - email_client - INFO - IMAP connection successful
+2026-05-03 18:05:00,653 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:05:00,654 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:06:00,681 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:06:00,681 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:06:02,472 - email_client - INFO - IMAP connection successful
+2026-05-03 18:06:04,141 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:06:04,142 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:07:04,175 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:07:04,175 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:07:06,325 - email_client - INFO - IMAP connection successful
+2026-05-03 18:07:07,621 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:07:07,622 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:08:07,651 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:08:07,651 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:08:09,643 - email_client - INFO - IMAP connection successful
+2026-05-03 18:08:11,131 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:08:11,131 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:09:11,165 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:09:11,165 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:09:16,647 - email_client - INFO - IMAP connection successful
+2026-05-03 18:09:18,256 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:09:18,256 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:10:18,282 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:10:18,282 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:10:21,610 - email_client - INFO - IMAP connection successful
+2026-05-03 18:10:22,708 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:10:22,709 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:11:22,736 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:11:22,737 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:11:24,635 - email_client - INFO - IMAP connection successful
+2026-05-03 18:11:25,610 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:11:25,610 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:12:25,639 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:12:25,639 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:12:28,155 - email_client - INFO - IMAP connection successful
+2026-05-03 18:12:29,027 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:12:29,028 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:13:29,066 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:13:29,067 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:13:31,705 - email_client - INFO - IMAP connection successful
+2026-05-03 18:13:32,943 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:13:32,944 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:14:32,975 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:14:32,980 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:14:35,015 - email_client - INFO - IMAP connection successful
+2026-05-03 18:14:35,961 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:14:35,961 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:15:35,990 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:15:35,991 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:15:38,091 - email_client - INFO - IMAP connection successful
+2026-05-03 18:15:39,267 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:15:39,267 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:16:39,294 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:16:39,295 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:16:40,599 - email_client - INFO - IMAP connection successful
+2026-05-03 18:16:41,452 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:16:41,453 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:17:41,481 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:17:41,481 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:17:43,019 - email_client - INFO - IMAP connection successful
+2026-05-03 18:17:44,147 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:17:44,147 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:18:44,176 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:18:44,177 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:18:48,717 - email_client - INFO - IMAP connection successful
+2026-05-03 18:18:50,880 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:18:50,881 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:19:50,926 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:19:50,926 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:19:52,913 - email_client - INFO - IMAP connection successful
+2026-05-03 18:19:54,246 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:19:54,246 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:20:54,285 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:20:54,285 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:20:56,202 - email_client - INFO - IMAP connection successful
+2026-05-03 18:20:57,053 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:20:57,053 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:21:57,082 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:21:57,082 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:21:58,629 - email_client - INFO - IMAP connection successful
+2026-05-03 18:21:59,622 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:21:59,623 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:22:59,690 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:22:59,691 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:23:01,058 - email_client - INFO - IMAP connection successful
+2026-05-03 18:23:02,102 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:23:02,102 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:24:02,130 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:24:02,131 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:24:03,540 - email_client - INFO - IMAP connection successful
+2026-05-03 18:24:04,746 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:24:04,747 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:25:04,784 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:25:04,784 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:25:07,919 - email_client - INFO - IMAP connection successful
+2026-05-03 18:25:08,891 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:25:08,892 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:26:09,006 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:26:09,007 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:26:10,419 - email_client - INFO - IMAP connection successful
+2026-05-03 18:26:11,317 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:26:11,333 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:27:11,515 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:27:11,516 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:27:12,824 - email_client - INFO - IMAP connection successful
+2026-05-03 18:27:13,701 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:27:13,701 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:28:13,727 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:28:13,727 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:28:15,407 - email_client - INFO - IMAP connection successful
+2026-05-03 18:28:16,288 - email_client - INFO - New email detected: 
+2026-05-03 18:28:18,681 - email_client - INFO - Total unread emails fetched (capped): 1
+2026-05-03 18:28:18,681 - __main__ - INFO - Unread emails found: 1
+2026-05-03 18:28:20,547 - email_client - INFO - Preparing reply to: abiramishankari26@gmail.com
+2026-05-03 18:28:20,549 - email_client - INFO - Connecting to SMTP server...
+2026-05-03 18:28:24,879 - email_client - INFO - Reply sent successfully
+2026-05-03 18:28:25,439 - database - INFO - Email 2129 marked as processed.
+2026-05-03 18:28:25,439 - email_client - INFO - Marking email as read: 2129
+2026-05-03 18:28:28,157 - email_client - INFO - Email marked as read
+2026-05-03 18:28:28,708 - __main__ - INFO - Reply sent and email marked as processed: 
+2026-05-03 18:29:28,871 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:29:28,871 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:29:30,594 - email_client - INFO - IMAP connection successful
+2026-05-03 18:29:31,345 - email_client - INFO - New email detected: 
+2026-05-03 18:29:31,951 - email_client - INFO - Total unread emails fetched (capped): 1
+2026-05-03 18:29:31,952 - __main__ - INFO - Unread emails found: 1
+2026-05-03 18:29:33,635 - email_client - INFO - Preparing reply to: abiramishankari05@gmail.com
+2026-05-03 18:29:33,637 - email_client - INFO - Connecting to SMTP server...
+2026-05-03 18:29:37,097 - email_client - INFO - Reply sent successfully
+2026-05-03 18:29:37,349 - database - INFO - Email 2130 marked as processed.
+2026-05-03 18:29:37,349 - email_client - INFO - Marking email as read: 2130
+2026-05-03 18:29:39,282 - email_client - INFO - Email marked as read
+2026-05-03 18:29:39,834 - __main__ - INFO - Reply sent and email marked as processed: 
+2026-05-03 18:30:40,010 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:30:40,011 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:30:41,474 - email_client - INFO - IMAP connection successful
+2026-05-03 18:30:42,390 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:30:42,390 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:31:42,545 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:31:42,546 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:31:43,919 - email_client - INFO - IMAP connection successful
+2026-05-03 18:31:44,879 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:31:44,880 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:32:45,032 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:32:45,033 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:32:46,294 - email_client - INFO - IMAP connection successful
+2026-05-03 18:32:47,107 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:32:47,109 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:33:47,229 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:33:47,230 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:33:48,525 - email_client - INFO - IMAP connection successful
+2026-05-03 18:33:49,349 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:33:49,352 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:34:49,473 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:34:49,474 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:34:50,896 - email_client - INFO - IMAP connection successful
+2026-05-03 18:34:51,778 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:34:51,779 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:35:51,896 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:35:51,909 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:35:54,589 - email_client - INFO - IMAP connection successful
+2026-05-03 18:35:55,607 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:35:55,608 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:36:55,640 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:36:55,641 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:36:59,366 - email_client - INFO - IMAP connection successful
+2026-05-03 18:37:00,826 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:37:00,827 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:38:00,860 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:38:00,861 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:38:02,672 - email_client - INFO - IMAP connection successful
+2026-05-03 18:38:03,548 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:38:03,549 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:39:03,578 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:39:03,579 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:39:05,065 - email_client - INFO - IMAP connection successful
+2026-05-03 18:39:06,002 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:39:06,003 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:40:06,034 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:40:06,035 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:40:08,913 - email_client - INFO - IMAP connection successful
+2026-05-03 18:40:09,918 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:40:09,918 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:41:09,946 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:41:09,946 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:41:25,203 - email_client - ERROR - IMAP fetch failed: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-05-03 18:41:25,205 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:41:25,206 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:42:25,237 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:42:25,237 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:42:38,107 - email_client - INFO - IMAP connection successful
+2026-05-03 18:42:40,170 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:42:40,170 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:43:40,242 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:43:40,242 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:43:57,852 - email_client - INFO - IMAP connection successful
+2026-05-03 18:43:59,174 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:43:59,175 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:44:59,205 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:44:59,205 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:45:01,413 - email_client - INFO - IMAP connection successful
+2026-05-03 18:45:02,364 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:45:02,365 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:46:02,397 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:46:02,397 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:46:03,768 - email_client - INFO - IMAP connection successful
+2026-05-03 18:46:04,603 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:46:04,603 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:47:04,631 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:47:04,635 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:47:06,159 - email_client - INFO - IMAP connection successful
+2026-05-03 18:47:06,991 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:47:06,991 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:48:07,031 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:48:07,032 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:48:08,471 - email_client - INFO - IMAP connection successful
+2026-05-03 18:48:09,417 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:48:09,417 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:49:09,471 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:49:09,472 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:49:11,135 - email_client - INFO - IMAP connection successful
+2026-05-03 18:49:12,249 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:49:12,249 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:50:12,273 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:50:12,274 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:50:13,721 - email_client - INFO - IMAP connection successful
+2026-05-03 18:50:14,623 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:50:14,624 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:51:14,652 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:51:14,652 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:51:16,175 - email_client - INFO - IMAP connection successful
+2026-05-03 18:51:17,350 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:51:17,351 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:52:17,378 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:52:17,379 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:52:20,023 - email_client - INFO - IMAP connection successful
+2026-05-03 18:52:21,223 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:52:21,224 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:53:21,255 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:53:21,256 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:53:22,646 - email_client - INFO - IMAP connection successful
+2026-05-03 18:53:23,503 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:53:23,504 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:54:23,540 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:54:23,541 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:54:27,260 - email_client - INFO - IMAP connection successful
+2026-05-03 18:54:28,402 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:54:28,403 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:55:28,433 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:55:28,433 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:55:30,462 - email_client - INFO - IMAP connection successful
+2026-05-03 18:55:31,550 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:55:31,551 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:56:31,583 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:56:31,583 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:56:33,868 - email_client - INFO - IMAP connection successful
+2026-05-03 18:56:35,080 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:56:35,080 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:57:35,113 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:57:35,113 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:57:36,987 - email_client - INFO - IMAP connection successful
+2026-05-03 18:57:37,926 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:57:37,927 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:58:37,957 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:58:37,958 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:58:39,336 - email_client - INFO - IMAP connection successful
+2026-05-03 18:58:40,229 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:58:40,229 - __main__ - INFO - Unread emails found: 0
+2026-05-03 18:59:40,260 - __main__ - INFO - Checking inbox for unread emails...
+2026-05-03 18:59:40,260 - email_client - INFO - Connecting to Gmail IMAP...
+2026-05-03 18:59:41,911 - email_client - INFO - IMAP connection successful
+2026-05-03 18:59:43,115 - email_client - INFO - Total unread emails fetched (capped): 0
+2026-05-03 18:59:43,115 - __main__ - INFO - Unread emails found: 0

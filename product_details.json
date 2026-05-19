@@ -1,0 +1,37 @@
+{
+  "products": [
+    {
+      "product_name": "Traditional Grocery and Wholesale Essentials",
+      "description": "We supply traditional grocery and wholesale items including rice, grains, pulses, dal, spices, masala products, edible oils, ghee, flour, dry fruits, nuts, sugar, jaggery, and household essentials.",
+      "price": "Price varies by item, brand, quality grade, and quantity.",
+      "availability": "Most core essentials are generally stocked; exact availability is confirmed at order time.",
+      "categories": [
+        "Rice",
+        "Grains",
+        "Pulses and Dal",
+        "Spices and Masala",
+        "Edible Oils and Ghee",
+        "Flour",
+        "Dry Fruits and Nuts",
+        "Sugar and Jaggery",
+        "Household Essentials"
+      ],
+      "faqs": [
+        {
+          "question": "What are your main products?",
+          "answer": "Main products include Ponni Rice, Idly Rice, Seeraga Samba Rice, Toor Dal, Urad Dal, Turmeric Powder, Chilli Powder, Groundnut Oil, Coconut Oil, Desi Ghee, Wheat Flour, Cashew Nuts, Almonds, Jaggery, Detergent Powder, and Agarbathi."
+        },
+        {
+          "question": "Do you accept wholesale and bulk orders?",
+          "answer": "Yes. We accept wholesale orders, retail purchases, bulk orders for functions, and local delivery requests."
+        },
+        {
+          "question": "Can you share exact pricing?",
+          "answer": "Please share the required products and quantity. Pricing is shared after confirming requirement and current availability."
+        }
+      ],
+      "return_refund_details": "Return or refund support is handled case-by-case for damaged or incorrect items reported promptly.",
+      "shipping_information": "Local delivery requests are supported based on location and order size."
+    }
+  ]
+}
