@@ -1,23 +1,19 @@
 {
   "company_name": "Shree Vigneshwara Traders",
-  "address": "India",
-  "contact_email": "jayaragul.in@gmail.com",
-  "phone_number": "+91-0000000000",
-  "business_hours": "Monday to Saturday, 9:00 AM to 8:00 PM",
-  "website": "",
-  "policies": {
-    "order_policy": "We accept retail, wholesale, and bulk function orders based on product availability.",
-    "pricing_policy": "Prices vary by product grade, brand, and quantity. Final pricing is shared after confirming requirement and quantity.",
-    "delivery_policy": "Local delivery requests are accepted based on location and order size.",
-    "return_refund_policy": "Return or refund support is handled case-by-case for damaged or incorrect items reported promptly.",
-    "support_policy": "Customer support is available during business hours through email and phone."
-  },
-  "brand_tone": "Professional, warm, practical, and helpful",
-  "business_type": "Traditional grocery and wholesale trader",
-  "service_offerings": [
-    "Retail purchases",
-    "Wholesale orders",
-    "Bulk orders for functions",
-    "Local delivery requests"
-  ]
+  "industry": "Wholesale & Distribution",
+  "founded_year": 1998,
+  "headquarters": "Coimbatore, Tamil Nadu, India",
+  "website": "https://www.shreevigneshwaratraders.in",
+  "description": "Shree Vigneshwara Traders is a family-owned business engaged in the wholesale distribution of agricultural and household products, known for trust, quality, and long-standing customer relationships.",
+  "mission": "To deliver quality products at fair prices while maintaining strong relationships with customers and suppliers.",
+  "vision": "To expand across South India while preserving our traditional business values.",
+  "core_values": [
+    "Trust",
+    "Commitment",
+    "Fair Dealing",
+    "Customer Satisfaction"
+  ],
+  "proprietor_name": "R. Gopalakrishnan",
+  "contact_email": "svt.coimbatore@gmail.com",
+  "phone": "+91-94430-12345"
 }

@@ -1,37 +1,107 @@
 {
-  "products": [
+  "product_categories": [
     {
-      "product_name": "Traditional Grocery and Wholesale Essentials",
-      "description": "We supply traditional grocery and wholesale items including rice, grains, pulses, dal, spices, masala products, edible oils, ghee, flour, dry fruits, nuts, sugar, jaggery, and household essentials.",
-      "price": "Price varies by item, brand, quality grade, and quantity.",
-      "availability": "Most core essentials are generally stocked; exact availability is confirmed at order time.",
-      "categories": [
-        "Rice",
-        "Grains",
-        "Pulses and Dal",
-        "Spices and Masala",
-        "Edible Oils and Ghee",
-        "Flour",
-        "Dry Fruits and Nuts",
-        "Sugar and Jaggery",
-        "Household Essentials"
-      ],
-      "faqs": [
-        {
-          "question": "What are your main products?",
-          "answer": "Main products include Ponni Rice, Idly Rice, Seeraga Samba Rice, Toor Dal, Urad Dal, Turmeric Powder, Chilli Powder, Groundnut Oil, Coconut Oil, Desi Ghee, Wheat Flour, Cashew Nuts, Almonds, Jaggery, Detergent Powder, and Agarbathi."
-        },
-        {
-          "question": "Do you accept wholesale and bulk orders?",
-          "answer": "Yes. We accept wholesale orders, retail purchases, bulk orders for functions, and local delivery requests."
-        },
-        {
-          "question": "Can you share exact pricing?",
-          "answer": "Please share the required products and quantity. Pricing is shared after confirming requirement and current availability."
-        }
-      ],
-      "return_refund_details": "Return or refund support is handled case-by-case for damaged or incorrect items reported promptly.",
-      "shipping_information": "Local delivery requests are supported based on location and order size."
+      "category_name": "Rice & Grains",
+      "products": [
+        "Ponni Rice",
+        "Idly Rice",
+        "Seeraga Samba Rice",
+        "Basmati Rice",
+        "Raw Rice",
+        "Boiled Rice",
+        "Ragi",
+        "Wheat",
+        "Maize"
+      ]
+    },
+    {
+      "category_name": "Pulses & Dal",
+      "products": [
+        "Toor Dal",
+        "Urad Dal",
+        "Moong Dal",
+        "Chana Dal",
+        "Masoor Dal",
+        "Green Gram",
+        "Black Chana"
+      ]
+    },
+    {
+      "category_name": "Spices & Masala",
+      "products": [
+        "Turmeric Powder",
+        "Chilli Powder",
+        "Coriander Powder",
+        "Garam Masala",
+        "Whole Spices (Cloves, Cardamom, Cinnamon)",
+        "Mustard Seeds",
+        "Cumin Seeds",
+        "Pepper"
+      ]
+    },
+    {
+      "category_name": "Oil & Ghee",
+      "products": [
+        "Groundnut Oil",
+        "Sunflower Oil",
+        "Coconut Oil",
+        "Palm Oil",
+        "Desi Ghee"
+      ]
+    },
+    {
+      "category_name": "Flour & Atta",
+      "products": [
+        "Wheat Flour (Atta)",
+        "Maida",
+        "Rava (Sooji)",
+        "Besan Flour",
+        "Multigrain Flour"
+      ]
+    },
+    {
+      "category_name": "Dry Fruits & Nuts",
+      "products": [
+        "Cashew Nuts",
+        "Almonds",
+        "Raisins",
+        "Pistachios",
+        "Dates"
+      ]
+    },
+    {
+      "category_name": "Sugar & Sweeteners",
+      "products": [
+        "White Sugar",
+        "Brown Sugar",
+        "Jaggery (Solid & Powder)",
+        "Palm Jaggery"
+      ]
+    },
+    {
+      "category_name": "Household Essentials",
+      "products": [
+        "Bath Soap",
+        "Detergent Powder",
+        "Dish Wash Liquid",
+        "Cleaning Powder",
+        "Agarbathi (Incense Sticks)"
+      ]
     }
-  ]
+  ],
+  "services": [
+    "Wholesale Supply",
+    "Retail Sales",
+    "Bulk Orders for Functions",
+    "Home Delivery (Local Area)",
+    "Credit Facility for Regular Customers"
+  ],
+  "special_features": [
+    "Direct sourcing from farmers",
+    "Competitive wholesale pricing",
+    "Trusted local brand",
+    "Flexible packaging options",
+    "Long-term customer relationships"
+  ],
+  "contact_number": "+91-94430-12345"
 }
