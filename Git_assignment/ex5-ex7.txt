@@ -1,0 +1,11 @@
+Document:
+
+clone
+remote add origin
+push
+fetch
+pull
+log
+diff
+README
+gitignore
