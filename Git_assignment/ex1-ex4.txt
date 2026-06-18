@@ -1,0 +1,37 @@
+Exercise 1: Git Installation & Configuration
+
+Commands:
+git config --global user.name "Srimathi"
+git config --global user.email "ssrimathi8300@gmail.com"
+
+Result:
+Configured Git username and email.
+
+
+Exercise 2: Create Local Repository
+
+Commands:
+mkdir employee-portal
+git init
+
+Result:
+Initialized local Git repository.
+
+
+Exercise 3: Tracking Changes
+
+Commands:
+git status
+git add app.py
+
+Result:
+Tracked and staged files.
+
+
+Exercise 4: Commit Best Practices
+
+Commands:
+git commit -m "Add application entry point"
+
+Result:
+Created meaningful commits.
